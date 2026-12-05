@@ -3,8 +3,8 @@ import logging
 import time
 
 from file_io import read_contest_json, write_contest_json
-from get_data import get_contests, get_problems
-from ratings import ProblemRatings, backfill_missing_ratings
+from get_data import get_contest_problems, get_contests, get_problems
+from ratings import ProblemRatings, sync_ratings
 from update_data import update_contest
 from utils import classify_contest_type
 
@@ -33,25 +33,29 @@ def get_driver():
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--backfill-only", action="store_true",
-                        help="Recheck all stored missing ratings using the API, without browser crawling")
+    parser.add_argument("--sync-only", "--backfill-only", dest="sync_only",
+                        action="store_true",
+                        help="Synchronize all stored ratings using the API, without browser crawling")
+    parser.add_argument("--include-standings", action="store_true",
+                        help="Also check contest standings for ratings absent from problemset")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
     contests = get_contests()
-    ratings = ProblemRatings(contests, get_problems())
+    load_standings = get_contest_problems if args.include_standings else None
+    ratings = ProblemRatings(get_problems(), load_standings)
     stored_contests = read_contest_json()
-    counts = backfill_missing_ratings(stored_contests, ratings)
-    if counts["restored_exact"] or counts["restored_shared"]:
+    counts = sync_ratings(stored_contests, ratings)
+    if counts["restored"] or counts["updated"]:
         write_contest_json(stored_contests)
-    if args.backfill_only:
+    if args.sync_only:
         return
 
     driver = get_driver()
     try:
         for contest in contests:
             passed_time_seconds = time.time() - contest["startTimeSeconds"]
-            # Only page crawling is limited to eight weeks; API backfill above is not.
+            # Only page crawling is limited to eight weeks; API synchronization above is not.
             if passed_time_seconds > 60 * 60 * 24 * 7 * 8:
                 continue
             if contest["phase"] != "FINISHED":

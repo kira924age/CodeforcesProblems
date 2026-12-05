@@ -19,28 +19,42 @@ $ source venv/bin/activate
 (venv) $ python main.py
 ```
 
-Every run first rechecks missing ratings in all saved contests against the
-Codeforces API. HTML crawling remains limited to contests from the last eight
-weeks. Existing ratings are preserved.
+Every run first synchronizes ratings in all saved contests against the
+Codeforces API, including increases and decreases to existing values. Only
+HTML crawling remains limited to contests from the last eight weeks.
 
-Shared problems are matched only between a unique Div.1/Div.2 pair with the same
-start time, duration, and contest name apart from the division. A problem must
-have a unique exact name match within the paired contest; unrelated same-name
-problems are not used.
+Ratings are resolved by exact `(contestId, index)` from `problemset.problems`.
+If the problem or its rating is absent, the crawler reads the target contest's
+`contest.standings` response and checks the same identity there. This also
+covers shared Div.1/Div.2 tasks without guessing based on problem names.
+Same-name tasks in a paired contest may have different ratings (for example,
+634/F and 635/A), so names are never used to transfer a rating.
 
-To backfill API ratings without starting Chrome, run from this directory:
+Standings responses, including failures, are cached per contest for each run.
+Standings requests are separated by at least 2.1 seconds and have a 30-second timeout.
+A full archive sync therefore makes additional API calls for contests missing
+from the problemset response. Failed lookups are retried on the next run.
+If an official rating is unavailable, invalid, or cannot be fetched, any saved
+rating is preserved. A failure fetching the primary APIs aborts before writing.
+HTML fallback also rejects redirects to another problem or a login page.
+
+To synchronize API ratings without starting Chrome, run from this directory:
 
 ```sh
-python main.py --backfill-only
+python main.py --sync-only
 cp contests.json ../cf-problems-frontend/src/utils/contests.json
 ```
 
-The `rating_backfill_summary` log reports restored exact/shared matches and
-unresolved entries. Unresolved entries are not necessarily errors: Codeforces
-does not publish ratings for every problem. HTML fallback logs distinguish
-missing elements, empty text, malformed ratings, and WebDriver errors, with the
-contest ID, problem index, and URL. Missing elements also include the page title
-and current URL to help identify unexpected pages.
+The previous `--backfill-only` flag remains an alias for this API-only mode;
+it now synchronizes existing ratings too.
+
+Changed ratings log their contest, problem index, old/new values, and source.
+The `rating_sync_summary` log counts restored, updated, unchanged, and unresolved
+entries. Unresolved entries are not necessarily errors: Codeforces does not
+publish ratings for every problem. Standings request failures have a separate
+`rating_standings_error` warning. HTML fallback logs distinguish missing
+elements, empty text, malformed ratings, unexpected URLs, and WebDriver errors.
+Missing elements also include the page title and current URL.
 
 ## Tests
 

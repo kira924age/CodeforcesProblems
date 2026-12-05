@@ -1,8 +1,14 @@
 name: Regular Crawl
 on:
   schedule:
-    - cron: '0 0 * * *' # Once per day at midnight
+    - cron: '0 0 * * 1-6' # Daily problemset sync, Monday through Saturday (UTC)
+    - cron: '0 0 * * 0' # Sunday full sync, including standings (09:00 JST)
   workflow_dispatch:
+    inputs:
+      include_standings:
+        description: 'Also check standings for ratings absent from problemset'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,7 +42,14 @@ jobs:
       working-directory: ${{ github.workspace }}/cf-problems-crawler
 
     - name: run script
-      run: python main.py
+      env:
+        INCLUDE_STANDINGS: ${{ github.event.schedule == '0 0 * * 0' || (github.event_name == 'workflow_dispatch' && inputs.include_standings) }}
+      run: |
+        if [ "$INCLUDE_STANDINGS" = "true" ]; then
+          python main.py --include-standings
+        else
+          python main.py
+        fi
       working-directory: ${{ github.workspace }}/cf-problems-crawler
 
     - name: copy contests.json

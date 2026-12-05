@@ -36,11 +36,14 @@ def main():
     parser.add_argument("--sync-only", "--backfill-only", dest="sync_only",
                         action="store_true",
                         help="Synchronize all stored ratings using the API, without browser crawling")
+    parser.add_argument("--include-standings", action="store_true",
+                        help="Also check contest standings for ratings absent from problemset")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
     contests = get_contests()
-    ratings = ProblemRatings(get_problems(), get_contest_problems)
+    load_standings = get_contest_problems if args.include_standings else None
+    ratings = ProblemRatings(get_problems(), load_standings)
     stored_contests = read_contest_json()
     counts = sync_ratings(stored_contests, ratings)
     if counts["restored"] or counts["updated"]:

@@ -603,19 +603,23 @@
    },
    {
     "index": "C",
-    "name": "Lavencia Oranges"
+    "name": "Lavencia Oranges",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Robot Championship"
+    "name": "Robot Championship",
+    "rating": 1900
    },
    {
     "index": "E",
-    "name": "Matrix Puzzle"
+    "name": "Matrix Puzzle",
+    "rating": 2100
    },
    {
     "index": "F",
-    "name": "Aura Battle"
+    "name": "Aura Battle",
+    "rating": 2600
    }
   ]
  },
@@ -772,19 +776,23 @@
    },
    {
     "index": "C",
-    "name": "K Is Important"
+    "name": "K Is Important",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "What a SauSaGe! It's All Meat"
+    "name": "What a SauSaGe! It's All Meat",
+    "rating": 1500
    },
    {
     "index": "E",
-    "name": "KiaKio and Energy Intervals"
+    "name": "KiaKio and Energy Intervals",
+    "rating": 2300
    },
    {
     "index": "F",
-    "name": "AghaBalaSar and Hamed"
+    "name": "AghaBalaSar and Hamed",
+    "rating": 2600
    }
   ]
  },
@@ -941,23 +949,28 @@
    },
    {
     "index": "C1",
-    "name": "Floor of MEX (Easy Version)"
+    "name": "Floor of MEX (Easy Version)",
+    "rating": 1200
    },
    {
     "index": "C2",
-    "name": "Floor of MEX (Hard Version)"
+    "name": "Floor of MEX (Hard Version)",
+    "rating": 1800
    },
    {
     "index": "D",
-    "name": "Culling Game"
+    "name": "Culling Game",
+    "rating": 2000
    },
    {
     "index": "E",
-    "name": "Traveling the World"
+    "name": "Traveling the World",
+    "rating": 2300
    },
    {
     "index": "F",
-    "name": "PLUSworld"
+    "name": "PLUSworld",
+    "rating": 2900
    }
   ]
  },
@@ -1246,19 +1259,23 @@
    },
    {
     "index": "C",
-    "name": "Hot Potatoes at the Fairy Warehouse"
+    "name": "Hot Potatoes at the Fairy Warehouse",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "A Ribbon for Tomorrow"
+    "name": "A Ribbon for Tomorrow",
+    "rating": 1600
    },
    {
     "index": "E",
-    "name": "Even If the World Turns"
+    "name": "Even If the World Turns",
+    "rating": 2100
    },
    {
     "index": "F",
-    "name": "How Long Until Nothing Remains?"
+    "name": "How Long Until Nothing Remains?",
+    "rating": 2300
    }
   ]
  },
@@ -1484,19 +1501,23 @@
    },
    {
     "index": "C",
-    "name": "Rank Subsequence"
+    "name": "Rank Subsequence",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Permutation Cuts"
+    "name": "Permutation Cuts",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Double-Rift Dial"
+    "name": "Double-Rift Dial",
+    "rating": 2000
    },
    {
     "index": "F",
-    "name": "Xor Permutation Matrix"
+    "name": "Xor Permutation Matrix",
+    "rating": 2300
    }
   ]
  },
@@ -1843,19 +1864,23 @@
    },
    {
     "index": "C",
-    "name": "Nim Game Is XOR Game"
+    "name": "Nim Game Is XOR Game",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Decidophobia"
+    "name": "Decidophobia",
+    "rating": 1600
    },
    {
     "index": "E",
-    "name": "Revival"
+    "name": "Revival",
+    "rating": 2200
    },
    {
     "index": "F",
-    "name": "Hunting the Beast"
+    "name": "Hunting the Beast",
+    "rating": 2500
    }
   ]
  },
@@ -2321,19 +2346,23 @@
    },
    {
     "index": "C",
-    "name": "Zhily and Bracket Swapping"
+    "name": "Zhily and Bracket Swapping",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Zhily and Barknights"
+    "name": "Zhily and Barknights",
+    "rating": 1600
    },
    {
     "index": "E",
-    "name": "Zhily and Signpost"
+    "name": "Zhily and Signpost",
+    "rating": 2300
    },
    {
     "index": "F",
-    "name": "Zhily and Cycle"
+    "name": "Zhily and Cycle",
+    "rating": 2800
    }
   ]
  },
@@ -2569,23 +2598,28 @@
    },
    {
     "index": "C",
-    "name": "Grid L"
+    "name": "Grid L",
+    "rating": 1400
    },
    {
     "index": "D1",
-    "name": "Unique Values (Easy version)"
+    "name": "Unique Values (Easy version)",
+    "rating": 1900
    },
    {
     "index": "D2",
-    "name": "Unique Values (Hard version)"
+    "name": "Unique Values (Hard version)",
+    "rating": 2000
    },
    {
     "index": "E",
-    "name": "Coloring a Red Black Tree"
+    "name": "Coloring a Red Black Tree",
+    "rating": 2300
    },
    {
     "index": "F",
-    "name": "MEX Replacement on Tree"
+    "name": "MEX Replacement on Tree",
+    "rating": 2700
    }
   ]
  },
@@ -2648,19 +2682,23 @@
    },
    {
     "index": "C",
-    "name": "Interval Mod"
+    "name": "Interval Mod",
+    "rating": 1700
    },
    {
     "index": "D",
-    "name": "RReeppeettiittiioonn"
+    "name": "RReeppeettiittiioonn",
+    "rating": 2000
    },
    {
     "index": "E",
-    "name": "Oriented Journey"
+    "name": "Oriented Journey",
+    "rating": 2200
    },
    {
     "index": "F",
-    "name": "Star Map"
+    "name": "Star Map",
+    "rating": 2700
    }
   ]
  },
@@ -3057,15 +3095,18 @@
    },
    {
     "index": "H1",
-    "name": "Bowser's Castle (Easy Version)"
+    "name": "Bowser's Castle (Easy Version)",
+    "rating": 3500
    },
    {
     "index": "H2",
-    "name": "Bowser's Castle (Medium Version)"
+    "name": "Bowser's Castle (Medium Version)",
+    "rating": 3500
    },
    {
     "index": "H3",
-    "name": "Bowser's Castle (Hard Version)"
+    "name": "Bowser's Castle (Hard Version)",
+    "rating": 3500
    }
   ]
  },
@@ -3427,23 +3468,28 @@
    },
    {
     "index": "C1",
-    "name": "Lost Civilization (Easy Version)"
+    "name": "Lost Civilization (Easy Version)",
+    "rating": 1300
    },
    {
     "index": "C2",
-    "name": "Lost Civilization (Hard Version)"
+    "name": "Lost Civilization (Hard Version)",
+    "rating": 1700
    },
    {
     "index": "D",
-    "name": "Recollect Numbers"
+    "name": "Recollect Numbers",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Rigged Bracket Sequence"
+    "name": "Rigged Bracket Sequence",
+    "rating": 2000
    },
    {
     "index": "F",
-    "name": "Binary Not Search and Queries"
+    "name": "Binary Not Search and Queries",
+    "rating": 2500
    },
    {
     "index": "G1",
@@ -3452,7 +3498,8 @@
    },
    {
     "index": "G2",
-    "name": "Monotone Monochrome Matrices (Hard Version)"
+    "name": "Monotone Monochrome Matrices (Hard Version)",
+    "rating": 2800
    }
   ]
  },
@@ -3604,23 +3651,28 @@
    },
    {
     "index": "C",
-    "name": "Game with a Fraction"
+    "name": "Game with a Fraction",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "Another Problem about Beautiful Pairs"
+    "name": "Another Problem about Beautiful Pairs",
+    "rating": 1600
    },
    {
     "index": "E1",
-    "name": "Interactive Graph (Simple Version)"
+    "name": "Interactive Graph (Simple Version)",
+    "rating": 1800
    },
    {
     "index": "E2",
-    "name": "Interactive Graph (Hard Version)"
+    "name": "Interactive Graph (Hard Version)",
+    "rating": 2000
    },
    {
     "index": "F",
-    "name": "Double Bracket Sequence"
+    "name": "Double Bracket Sequence",
+    "rating": 2500
    }
   ]
  },
@@ -3730,23 +3782,28 @@
    },
    {
     "index": "C",
-    "name": "Restricted Sorting"
+    "name": "Restricted Sorting",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Shortest Statement Ever"
+    "name": "Shortest Statement Ever",
+    "rating": 1800
    },
    {
     "index": "E",
-    "name": "Jerry and Tom"
+    "name": "Jerry and Tom",
+    "rating": 2300
    },
    {
     "index": "F",
-    "name": "Cool Problem"
+    "name": "Cool Problem",
+    "rating": 2600
    },
    {
     "index": "G",
-    "name": "Doors and Keys"
+    "name": "Doors and Keys",
+    "rating": 3500
    }
   ]
  },
@@ -3955,27 +4012,33 @@
    },
    {
     "index": "C",
-    "name": "Sorting Game"
+    "name": "Sorting Game",
+    "rating": 1200
    },
    {
     "index": "D1",
-    "name": "Sub-RBS (Easy Version)"
+    "name": "Sub-RBS (Easy Version)",
+    "rating": 1400
    },
    {
     "index": "D2",
-    "name": "Sub-RBS (Hard Version)"
+    "name": "Sub-RBS (Hard Version)",
+    "rating": 1900
    },
    {
     "index": "E",
-    "name": "Comparable Permutations"
+    "name": "Comparable Permutations",
+    "rating": 2300
    },
    {
     "index": "F",
-    "name": "Prufer Vertex"
+    "name": "Prufer Vertex",
+    "rating": 2500
    },
    {
     "index": "G",
-    "name": "Median Permutation"
+    "name": "Median Permutation",
+    "rating": 3200
    }
   ]
  },
@@ -4470,23 +4533,28 @@
    },
    {
     "index": "C",
-    "name": "Needle in a Haystack"
+    "name": "Needle in a Haystack",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "Wishing Cards"
+    "name": "Wishing Cards",
+    "rating": 1900
    },
    {
     "index": "E1",
-    "name": "Beautiful Patterns (Easy Version)"
+    "name": "Beautiful Patterns (Easy Version)",
+    "rating": 2400
    },
    {
     "index": "E2",
-    "name": "Beautiful Patterns (Hard Version)"
+    "name": "Beautiful Patterns (Hard Version)",
+    "rating": 2500
    },
    {
     "index": "F",
-    "name": "Secret Message"
+    "name": "Secret Message",
+    "rating": 3400
    }
   ]
  },
@@ -4764,19 +4832,23 @@
    },
    {
     "index": "C",
-    "name": "Cyclic Merging"
+    "name": "Cyclic Merging",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Marble Council"
+    "name": "Marble Council",
+    "rating": 1900
    },
    {
     "index": "E",
-    "name": "Binary Wine"
+    "name": "Binary Wine",
+    "rating": 2000
    },
    {
     "index": "F",
-    "name": "Path Split"
+    "name": "Path Split",
+    "rating": 2600
    }
   ]
  },
@@ -5300,23 +5372,28 @@
    },
    {
     "index": "D",
-    "name": "MAD Interactive Problem"
+    "name": "MAD Interactive Problem",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Rectangles"
+    "name": "Rectangles",
+    "rating": 2100
    },
    {
     "index": "F",
-    "name": "Twin Polynomials"
+    "name": "Twin Polynomials",
+    "rating": 2300
    },
    {
     "index": "G1",
-    "name": "Inverse Minimum Partition (Easy Version)"
+    "name": "Inverse Minimum Partition (Easy Version)",
+    "rating": 2500
    },
    {
     "index": "G2",
-    "name": "Inverse Minimum Partition (Hard Version)"
+    "name": "Inverse Minimum Partition (Hard Version)",
+    "rating": 3200
    }
   ]
  },
@@ -5589,7 +5666,8 @@
    },
    {
     "index": "B",
-    "name": "Incremental Path"
+    "name": "Incremental Path",
+    "rating": 1300
    },
    {
     "index": "C",
@@ -5598,23 +5676,28 @@
    },
    {
     "index": "D",
-    "name": "Grid Counting"
+    "name": "Grid Counting",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Limited Edition Shop"
+    "name": "Limited Edition Shop",
+    "rating": 2100
    },
    {
     "index": "F",
-    "name": "Attraction Theory"
+    "name": "Attraction Theory",
+    "rating": 2700
    },
    {
     "index": "G1",
-    "name": "Hidden Single (Version 1)"
+    "name": "Hidden Single (Version 1)",
+    "rating": 2600
    },
    {
     "index": "G2",
-    "name": "Hidden Single (Version 2)"
+    "name": "Hidden Single (Version 2)",
+    "rating": 2800
    }
   ]
  },
@@ -6040,23 +6123,28 @@
    },
    {
     "index": "C",
-    "name": "Cake Assignment"
+    "name": "Cake Assignment",
+    "rating": 1100
    },
    {
     "index": "D",
-    "name": "Antiamuny Wants to Learn Swap"
+    "name": "Antiamuny Wants to Learn Swap",
+    "rating": 1900
    },
    {
     "index": "E1",
-    "name": "Maple and Tree Beauty (Easy Version)"
+    "name": "Maple and Tree Beauty (Easy Version)",
+    "rating": 1800
    },
    {
     "index": "E2",
-    "name": "Maple and Tree Beauty (Hard Version)"
+    "name": "Maple and Tree Beauty (Hard Version)",
+    "rating": 2000
    },
    {
     "index": "F",
-    "name": "Antiamuny and Slider Movement"
+    "name": "Antiamuny and Slider Movement",
+    "rating": 2600
    }
   ]
  },
@@ -6166,23 +6254,28 @@
    },
    {
     "index": "C",
-    "name": "Against the Difference"
+    "name": "Against the Difference",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "For the Champion"
+    "name": "For the Champion",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "By the Assignment"
+    "name": "By the Assignment",
+    "rating": 2000
    },
    {
     "index": "F1",
-    "name": "From the Unknown (Easy Version)"
+    "name": "From the Unknown (Easy Version)",
+    "rating": 2100
    },
    {
     "index": "F2",
-    "name": "From the Unknown (Hard Version)"
+    "name": "From the Unknown (Hard Version)",
+    "rating": 2500
    }
   ]
  },
@@ -6475,27 +6568,33 @@
    },
    {
     "index": "C",
-    "name": "Double Perspective"
+    "name": "Double Perspective",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Stay or Mirror"
+    "name": "Stay or Mirror",
+    "rating": 1600
    },
    {
     "index": "E1",
-    "name": "Interactive RBS (Easy Version)"
+    "name": "Interactive RBS (Easy Version)",
+    "rating": 1900
    },
    {
     "index": "E2",
-    "name": "Interactive RBS (Medium Version)"
+    "name": "Interactive RBS (Medium Version)",
+    "rating": 2000
    },
    {
     "index": "E3",
-    "name": "Interactive RBS (Hard Version)"
+    "name": "Interactive RBS (Hard Version)",
+    "rating": 2300
    },
    {
     "index": "F",
-    "name": "Permutation Blackhole"
+    "name": "Permutation Blackhole",
+    "rating": 2600
    }
   ]
  },
@@ -7156,19 +7255,23 @@
    },
    {
     "index": "C",
-    "name": "Gellyfish and Flaming Peony"
+    "name": "Gellyfish and Flaming Peony",
+    "rating": 1500
    },
    {
     "index": "D",
-    "name": "Gellyfish and Camellia Japonica"
+    "name": "Gellyfish and Camellia Japonica",
+    "rating": 2100
    },
    {
     "index": "E",
-    "name": "Gellyfish and Eternal Violet"
+    "name": "Gellyfish and Eternal Violet",
+    "rating": 2700
    },
    {
     "index": "F",
-    "name": "Gellyfish and Forget-Me-Not"
+    "name": "Gellyfish and Forget-Me-Not",
+    "rating": 2900
    }
   ]
  },
@@ -7352,19 +7455,23 @@
    },
    {
     "index": "C",
-    "name": "Mex in the Grid"
+    "name": "Mex in the Grid",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Quartet Swapping"
+    "name": "Quartet Swapping",
+    "rating": 1800
    },
    {
     "index": "E",
-    "name": "23 Kingdom"
+    "name": "23 Kingdom",
+    "rating": 2200
    },
    {
     "index": "F",
-    "name": "Mani and Segments"
+    "name": "Mani and Segments",
+    "rating": 2500
    }
   ]
  },
@@ -7570,19 +7677,23 @@
    },
    {
     "index": "C",
-    "name": "Sports Betting"
+    "name": "Sports Betting",
+    "rating": 1400
    },
    {
     "index": "D",
-    "name": "Baggage Claim"
+    "name": "Baggage Claim",
+    "rating": 2300
    },
    {
     "index": "E",
-    "name": "Bermuda Triangle"
+    "name": "Bermuda Triangle",
+    "rating": 2400
    },
    {
     "index": "F",
-    "name": "Homework"
+    "name": "Homework",
+    "rating": 2800
    }
   ]
  },
@@ -8163,23 +8274,28 @@
    },
    {
     "index": "D",
-    "name": "Simple Permutation"
+    "name": "Simple Permutation",
+    "rating": 1700
    },
    {
     "index": "E1",
-    "name": "Canteen (Easy Version)"
+    "name": "Canteen (Easy Version)",
+    "rating": 1900
    },
    {
     "index": "E2",
-    "name": "Canteen (Hard Version)"
+    "name": "Canteen (Hard Version)",
+    "rating": 2300
    },
    {
     "index": "F1",
-    "name": "Key of Like (Easy Version)"
+    "name": "Key of Like (Easy Version)",
+    "rating": 2200
    },
    {
     "index": "F2",
-    "name": "Key of Like (Hard Version)"
+    "name": "Key of Like (Hard Version)",
+    "rating": 3100
    }
   ]
  },
@@ -8326,19 +8442,23 @@
    },
    {
     "index": "C",
-    "name": "Math Division"
+    "name": "Math Division",
+    "rating": 1800
    },
    {
     "index": "D",
-    "name": "Balancing"
+    "name": "Balancing",
+    "rating": 2500
    },
    {
     "index": "E",
-    "name": "Quaternary Matrix"
+    "name": "Quaternary Matrix",
+    "rating": 2700
    },
    {
     "index": "F",
-    "name": "MST in Modulo Graph"
+    "name": "MST in Modulo Graph",
+    "rating": 2600
    }
   ]
  },
@@ -8443,7 +8563,8 @@
    },
    {
     "index": "C",
-    "name": "Breach of Faith"
+    "name": "Breach of Faith",
+    "rating": 1500
    },
    {
     "index": "D",
@@ -8452,15 +8573,18 @@
    },
    {
     "index": "E",
-    "name": "Finding OR Sum"
+    "name": "Finding OR Sum",
+    "rating": 1900
    },
    {
     "index": "F",
-    "name": "Binary Subsequence Value Sum"
+    "name": "Binary Subsequence Value Sum",
+    "rating": 2300
    },
    {
     "index": "G",
-    "name": "Another Folding Strip"
+    "name": "Another Folding Strip",
+    "rating": 2700
    }
   ]
  },
@@ -8911,19 +9035,23 @@
    },
    {
     "index": "D",
-    "name": "Object Identification"
+    "name": "Object Identification",
+    "rating": 1400
    },
    {
     "index": "E",
-    "name": "White Magic"
+    "name": "White Magic",
+    "rating": 1900
    },
    {
     "index": "F",
-    "name": "Bitwise Slides"
+    "name": "Bitwise Slides",
+    "rating": 2300
    },
    {
     "index": "G",
-    "name": "Tropical Season"
+    "name": "Tropical Season",
+    "rating": 3300
    }
   ]
  },
@@ -9858,19 +9986,23 @@
    },
    {
     "index": "C",
-    "name": "Swap Columns and Find a Path"
+    "name": "Swap Columns and Find a Path",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "Move Back at a Cost"
+    "name": "Move Back at a Cost",
+    "rating": 1600
    },
    {
     "index": "E",
-    "name": "Adventurers"
+    "name": "Adventurers",
+    "rating": 2100
    },
    {
     "index": "F",
-    "name": "For the Emperor!"
+    "name": "For the Emperor!",
+    "rating": 3100
    }
   ]
  },
@@ -10730,19 +10862,23 @@
    },
    {
     "index": "C",
-    "name": "Concatenation of Arrays"
+    "name": "Concatenation of Arrays",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Skipping"
+    "name": "Skipping",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "C+K+S"
+    "name": "C+K+S",
+    "rating": 2400
    },
    {
     "index": "F",
-    "name": "Many Games"
+    "name": "Many Games",
+    "rating": 2900
    }
   ]
  },
@@ -11112,19 +11248,23 @@
    },
    {
     "index": "C",
-    "name": "Cards Partition"
+    "name": "Cards Partition",
+    "rating": 1600
    },
    {
     "index": "D",
-    "name": "Speedbreaker"
+    "name": "Speedbreaker",
+    "rating": 1900
    },
    {
     "index": "E",
-    "name": "Tree Pruning"
+    "name": "Tree Pruning",
+    "rating": 1700
    },
    {
     "index": "F",
-    "name": "Max Plus Min Plus Size"
+    "name": "Max Plus Min Plus Size",
+    "rating": 2200
    }
   ]
  },
@@ -11456,15 +11596,18 @@
    },
    {
     "index": "D",
-    "name": "Iris and Game on the Tree"
+    "name": "Iris and Game on the Tree",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Iris and the Tree"
+    "name": "Iris and the Tree",
+    "rating": 1800
    },
    {
     "index": "F",
-    "name": "Eri and Expanded Sets"
+    "name": "Eri and Expanded Sets",
+    "rating": 2300
    }
   ]
  },
@@ -27897,43 +28040,53 @@
   "problems": [
    {
     "index": "A",
-    "name": "Sequence of Comparisons"
+    "name": "Sequence of Comparisons",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Epic Novel"
+    "name": "Epic Novel",
+    "rating": 1300
    },
    {
     "index": "C",
-    "name": "Rhyme"
+    "name": "Rhyme",
+    "rating": 1800
    },
    {
     "index": "D",
-    "name": "Sweepstake"
+    "name": "Sweepstake",
+    "rating": 1800
    },
    {
     "index": "E",
-    "name": "Fix the String"
+    "name": "Fix the String",
+    "rating": 1700
    },
    {
     "index": "F",
-    "name": "Kotlinforces"
+    "name": "Kotlinforces",
+    "rating": 2000
    },
    {
     "index": "G",
-    "name": "A Battle Against a Dragon"
+    "name": "A Battle Against a Dragon",
+    "rating": 2500
    },
    {
     "index": "H",
-    "name": "Laser Beams"
+    "name": "Laser Beams",
+    "rating": 2900
    },
    {
     "index": "I",
-    "name": "Physical Examination"
+    "name": "Physical Examination",
+    "rating": 3200
    },
    {
     "index": "J",
-    "name": "Two Railroads"
+    "name": "Two Railroads",
+    "rating": 3000
    }
   ]
  },

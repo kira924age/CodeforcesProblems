@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
 
+import logging
 import time
 
 import requests
-from selenium import webdriver
+from selenium.common.exceptions import NoSuchElementException, TimeoutException, WebDriverException
 from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+
+from ratings import parse_difficulty
+
+logger = logging.getLogger(__name__)
 
 # unit: sec
 WAIT_TIME = 1
@@ -31,30 +37,47 @@ def get_problem_names_and_indexes(contest_url, driver):
     return names, indexes
 
 
-def get_problem_rating(contest_id, index, name, problem_url, problem_list,
-                       driver):
-    problem = [
-        x for x in problem_list
-        if x["contestId"] == contest_id and x["index"] == index
-    ]
+def get_problem_rating(contest_id, index, name, problem_url, ratings, driver):
+    match = ratings.find(contest_id, index, name)
+    if match is not None:
+        if match.contest_id != contest_id:
+            logger.info(
+                "rating_shared_match contest=%s index=%s rating=%s source_contest=%s source_index=%s",
+                contest_id, index, match.rating, match.contest_id, match.index,
+            )
+        return match.rating
 
-    if len(problem) != 0 and "rating" in problem[0]:
-        return problem[0]["rating"]
-
-    res = None
-    time.sleep(WAIT_TIME)
-    driver.get(problem_url)
-
+    logger.info("rating_html_fallback contest=%s index=%s url=%s reason=api_rating_unavailable",
+                contest_id, index, problem_url)
     try:
-        web_element = driver.find_element(By.CSS_SELECTOR,
-                                          "span[title='Difficulty']")
-        res = web_element.text[1:]
-    except:
-        pass
+        time.sleep(WAIT_TIME)
+        driver.get(problem_url)
+        element = driver.find_element(By.CSS_SELECTOR, "span[title='Difficulty']")
+        # Selenium .text can be empty for a hidden tag even when its DOM text exists.
+        try:
+            text = WebDriverWait(driver, 10).until(
+                lambda _: (element.get_attribute("textContent") or "").strip()
+            )
+        except TimeoutException:
+            logger.warning("rating_html_empty contest=%s index=%s url=%s",
+                           contest_id, index, problem_url)
+            return None
+        rating = parse_difficulty(text)
+    except NoSuchElementException:
+        logger.warning("rating_html_missing contest=%s index=%s url=%s page_title=%r current_url=%s",
+                       contest_id, index, problem_url, driver.title, driver.current_url)
+        return None
+    except ValueError as error:
+        logger.warning("rating_html_invalid contest=%s index=%s url=%s error=%s",
+                       contest_id, index, problem_url, error)
+        return None
+    except WebDriverException as error:
+        logger.warning("rating_html_error contest=%s index=%s url=%s error=%s: %s",
+                       contest_id, index, problem_url, type(error).__name__, error.msg)
+        return None
 
-    print(contest_id, index, "diff:", res)
-
-    return res
+    logger.info("rating_html_success contest=%s index=%s rating=%s", contest_id, index, rating)
+    return rating
 
 
 def get_contests():

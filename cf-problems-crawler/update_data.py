@@ -1,10 +1,8 @@
-import json
-
-from file_io import read_contest_json
+from file_io import read_contest_json, write_contest_json
 from get_data import get_problem_names_and_indexes, get_problem_rating
 
 
-def update_contest(contest_id, contest_type, contest_name, problem_list,
+def update_contest(contest_id, contest_type, contest_name, ratings,
                    driver):
     contest_url = "https://codeforces.com/contest/" + str(contest_id)
 
@@ -14,7 +12,7 @@ def update_contest(contest_id, contest_type, contest_name, problem_list,
     for key, (index, name) in enumerate(zip(indexes, names)):
         problem_url = contest_url + "/problem/" + index
         rating = get_problem_rating(contest_id, index, name, problem_url,
-                                    problem_list, driver)
+                                    ratings, driver)
 
         if not rating:
             problems[key] = {"index": index, "name": name}
@@ -51,5 +49,4 @@ def update_contest(contest_id, contest_type, contest_name, problem_list,
     else:
         contest_json = [add] + contest_json
 
-    with open('contests.json', "w") as file:
-        file.write(json.dumps(contest_json, indent=1))
+    write_contest_json(contest_json)

@@ -8,6 +8,19 @@ permissions:
   contents: read
 
 jobs:
+  crawler_test:
+    name: Run crawler tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r cf-problems-crawler/requirements.txt
+      - run: python -m unittest discover -s cf-problems-crawler -p 'test_*.py'
+
   frontend_test:
     name: Run frontend tests
     runs-on: ubuntu-latest

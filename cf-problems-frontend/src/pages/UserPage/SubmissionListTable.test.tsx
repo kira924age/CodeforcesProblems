@@ -66,6 +66,30 @@ test("renders a native five-column table, the first ten submissions, and existin
   ).not.toBeInTheDocument();
 });
 
+test.each([
+  [99999, "contest"],
+  [100000, "gym"],
+  [100001, "gym"],
+] as const)(
+  "routes contest ID %i problem and detail links through /%s",
+  (contestId, section) => {
+    const entry = submission(1);
+    render(
+      <SubmissionListTable
+        submission={[{ ...entry, problem: { ...entry.problem, contestId } }]}
+      />
+    );
+    expect(screen.getByRole("link", { name: "A. Problem 1" })).toHaveAttribute(
+      "href",
+      `https://codeforces.com/${section}/${contestId}/problem/A`
+    );
+    expect(screen.getByRole("link", { name: "Detail" })).toHaveAttribute(
+      "href",
+      `https://codeforces.com/${section}/${contestId}/submission/1001`
+    );
+  }
+);
+
 test("moves between pages and renders only the requested page in the original order", () => {
   render(<SubmissionListTable submission={history(21)} />);
   expect(screen.getByRole("button", { name: "Previous Page" })).toBeDisabled();

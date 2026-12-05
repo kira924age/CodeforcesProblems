@@ -1,18 +1,18 @@
+import argparse
+import logging
 import time
 
-import undetected_chromedriver as uc
-from selenium import webdriver
-from selenium.webdriver.chrome.service import Service
-# from webdriver_manager.chrome import ChromeDriverManager
-from webdriver_manager.core.os_manager import (ChromeType,
-                                               OperationSystemManager)
-
+from file_io import read_contest_json, write_contest_json
 from get_data import get_contests, get_problems
+from ratings import ProblemRatings, backfill_missing_ratings
 from update_data import update_contest
 from utils import classify_contest_type
 
 
 def get_driver():
+    import undetected_chromedriver as uc
+    from webdriver_manager.core.os_manager import ChromeType, OperationSystemManager
+
     options = uc.ChromeOptions()
     options.headless = True
     options.add_argument(
@@ -32,28 +32,35 @@ def get_driver():
 
 
 def main():
-    driver = get_driver()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--backfill-only", action="store_true",
+                        help="Recheck all stored missing ratings using the API, without browser crawling")
+    args = parser.parse_args()
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
     contests = get_contests()
-    problem_list = get_problems()
+    ratings = ProblemRatings(contests, get_problems())
+    stored_contests = read_contest_json()
+    counts = backfill_missing_ratings(stored_contests, ratings)
+    if counts["restored_exact"] or counts["restored_shared"]:
+        write_contest_json(stored_contests)
+    if args.backfill_only:
+        return
 
-    for contest in contests:
-        now_unix_time = time.time()
-        passed_time_seconds = now_unix_time - contest["startTimeSeconds"]
-
-        # look only within 8 weeks
-        if passed_time_seconds > 60 * 60 * 24 * 7 * 8:
-            continue
-
-        if contest["phase"] != "FINISHED":
-            continue
-
-        contest_type = classify_contest_type(contest["name"])
-        update_contest(
-            contest["id"], contest_type, contest["name"], problem_list, driver
-        )
-
-    driver.quit()
+    driver = get_driver()
+    try:
+        for contest in contests:
+            passed_time_seconds = time.time() - contest["startTimeSeconds"]
+            # Only page crawling is limited to eight weeks; API backfill above is not.
+            if passed_time_seconds > 60 * 60 * 24 * 7 * 8:
+                continue
+            if contest["phase"] != "FINISHED":
+                continue
+            contest_type = classify_contest_type(contest["name"])
+            update_contest(contest["id"], contest_type, contest["name"], ratings, driver)
+    finally:
+        driver.quit()
 
 
-main()
+if __name__ == "__main__":
+    main()

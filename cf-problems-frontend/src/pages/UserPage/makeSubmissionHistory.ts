@@ -1,3 +1,5 @@
+import type { Submission } from "../../utils/TypedCachedApiClient";
+import type { HeatmapDatum } from "./heatmapUtils";
 function formatDate(dateSecond: number): string {
   const date = new Date(dateSecond * 1000);
   const yyyy = String(date.getFullYear());
@@ -6,10 +8,12 @@ function formatDate(dateSecond: number): string {
   return `${yyyy}-${mm}-${dd}`;
 }
 
-export const makeSubmissionHistory = (submission: any[]) => {
+export const makeSubmissionHistory = (
+  submission: Pick<Submission, "creationTimeSeconds">[]
+) => {
   let count = 0;
-  let submissionHistory: any[] = [];
-  const revSubmission: any[] = submission.slice().reverse();
+  const submissionHistory: HeatmapDatum[] = [];
+  const revSubmission = submission.slice().reverse();
   const numSubmission = revSubmission.length;
 
   for (let i = 0; i < numSubmission; i++) {

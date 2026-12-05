@@ -7,7 +7,7 @@ import "./UserNameLabel.css";
 
 interface Props {
   userId: string;
-  rating: number;
+  rating: number | undefined;
 }
 
 const UserNameLabel: React.FunctionComponent<Props> = (props: Props) => {

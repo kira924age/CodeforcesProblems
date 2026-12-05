@@ -5,7 +5,7 @@ import Switch from "../../components/ui/Switch";
 
 import ContestTable from "./ContestTable";
 import "./TableTab.css";
-import { useLocalStorage } from "../../utils/localStorage";
+import { useLocalStorage, isString, isBoolean } from "../../utils/localStorage";
 
 type Props = {
   submissions: Map<string, boolean>;
@@ -18,17 +18,20 @@ const TableTabButtons: React.FunctionComponent<Props> = (props: Props) => {
   const categories = React.useRef<HTMLDivElement>(null);
   const [contest, setContest] = useLocalStorage(
     "activeTab",
-    "Educational Codeforces Rounds"
+    "Educational Codeforces Rounds",
+    isString
   );
 
   const [isShowDifficulty, setIsShowDifficulty] = useLocalStorage(
     "isShowDifficulty",
-    true
+    true,
+    isBoolean
   );
 
   const [isReverseOrder, setIsReverseOrder] = useLocalStorage(
     "isReverseOrder",
-    false
+    false,
+    isBoolean
   );
 
   React.useLayoutEffect(() => {

@@ -1,10 +1,16 @@
-import { firstAcceptedSubmissions } from "./firstAcceptedSubmissions";
+import {
+  firstAcceptedSubmissions,
+  type SubmissionActivity,
+} from "./firstAcceptedSubmissions";
 
 // UTC is used only to number local calendar dates, avoiding 23/25-hour DST days.
 const localDayNumber = (date: Date): number =>
   Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000;
 
-export const makeAchievementData = (submission: any[], now = new Date()) => {
+export const makeAchievementData = (
+  submission: SubmissionActivity[],
+  now = new Date()
+) => {
   const firstAccepted = firstAcceptedSubmissions(submission);
   const year = now.getFullYear();
   const month = now.getMonth();

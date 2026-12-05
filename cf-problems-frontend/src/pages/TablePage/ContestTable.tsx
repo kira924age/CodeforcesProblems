@@ -9,7 +9,7 @@ import {
   filterProblems,
 } from "./contestTableUtils";
 
-import { useLocalStorage } from "../../utils/localStorage";
+import { useLocalStorage, isPositiveInteger } from "../../utils/localStorage";
 
 import { cachedContestArray } from "../../utils/TypedCachedApiClient";
 
@@ -26,7 +26,11 @@ interface ContestTableProps {
 const ContestTable: React.FC<ContestTableProps> = (props) => {
   const [page, setPage] = React.useState(1);
   const { submissions, isFetchFailure } = props;
-  const [pageSize, setPageSize] = useLocalStorage("pageSize", 50);
+  const [pageSize, setPageSize] = useLocalStorage(
+    "pageSize",
+    50,
+    isPositiveInteger
+  );
 
   const allProblems = cachedContestArray();
   let problemData = filterProblems(props.name, allProblems);

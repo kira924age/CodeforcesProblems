@@ -19,7 +19,12 @@ interface ThemeProviderProps extends React.HTMLAttributes<HTMLDivElement> {
 export const ThemeProvider: React.FC<ThemeProviderProps> = (
   props: ThemeProviderProps
 ) => {
-  const [themeId, setThemeId] = useLocalStorage<string>("theme", "light");
+  const [themeId, setThemeId] = useLocalStorage(
+    "theme",
+    "light",
+    (value): value is ThemeId =>
+      value === "light" || value === "dark" || value === "purple"
+  );
 
   React.useLayoutEffect(() => {
     const { classList } = document.documentElement;

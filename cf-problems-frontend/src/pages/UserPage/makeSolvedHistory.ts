@@ -1,4 +1,8 @@
-import { firstAcceptedSubmissions } from "./firstAcceptedSubmissions";
+import type { SolvedHistoryPoint } from "./climbingChartConfig";
+import {
+  firstAcceptedSubmissions,
+  type SubmissionActivity,
+} from "./firstAcceptedSubmissions";
 import { getRatingColor } from "../../utils/colors";
 
 function formatDate(dateSecond: number): string {
@@ -9,7 +13,7 @@ function formatDate(dateSecond: number): string {
   return `${yyyy}-${mm}-${dd}`;
 }
 
-export const makeSolvedHistory = (submission: any[]) => {
+export const makeSolvedHistory = (submission: SubmissionActivity[]) => {
   let count = 0;
   let cntRed = 0;
   let cntOrange = 0;
@@ -20,7 +24,10 @@ export const makeSolvedHistory = (submission: any[]) => {
   let cntGrey = 0;
   let cntOther = 0;
 
-  let solvedHistory: any[] = [];
+  const solvedHistory: (SolvedHistoryPoint & {
+    dateFormat: string;
+    count: number;
+  })[] = [];
 
   const newRevSubmission = firstAcceptedSubmissions(submission);
 

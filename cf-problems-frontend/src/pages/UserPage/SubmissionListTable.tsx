@@ -72,7 +72,9 @@ const SubmissionListTable: React.FunctionComponent<Props> = ({
           </thead>
           <tbody>
             {visibleSubmissions.map((entry) => {
-              const contestUrl = `https://codeforces.com/contest/${entry.problem.contestId}`;
+              const contestId = entry.problem.contestId;
+              const section = Number(contestId) >= 100000 ? "gym" : "contest";
+              const contestUrl = `https://codeforces.com/${section}/${contestId}`;
               return (
                 <tr key={entry.submissionId}>
                   <td>

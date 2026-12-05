@@ -1,11 +1,11 @@
-interface Submission {
+export interface SubmissionActivity {
   verdict?: string;
   creationTimeSeconds: number;
-  problem: { contestId?: number; index: string };
+  problem: { contestId?: number; index: string; rating?: number };
 }
 
 /** One first AC per problem, in chronological order, without changing the input. */
-export function firstAcceptedSubmissions<T extends Submission>(
+export function firstAcceptedSubmissions<T extends SubmissionActivity>(
   submissions: T[]
 ): T[] {
   const first = new Map<string, T>();

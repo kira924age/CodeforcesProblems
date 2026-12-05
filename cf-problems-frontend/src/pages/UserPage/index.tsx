@@ -21,7 +21,7 @@ import {
 
 type Profile = {
   userId: string;
-  rating: number;
+  rating: number | undefined;
   submissions: Submission[];
   achievements: ReturnType<typeof makeAchievementData>;
   solvedHistory: ReturnType<typeof makeSolvedHistory>;

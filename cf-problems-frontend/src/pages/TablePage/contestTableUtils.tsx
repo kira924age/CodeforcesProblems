@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+import type { Contest } from "../../utils/contestTypes";
 import DifficultyCircle from "../../components/DifficultyCircle";
 
 import { getRatingColorClass } from "../../utils/colors";
@@ -72,14 +74,15 @@ export const makeContestColumns = (contest: string) => {
 const PREFIX = "https://codeforces.com/contest/";
 
 export const makeContestTable = (
-  problemData: object[],
+  problemData: Contest[],
   isShowDifficulty: boolean,
   submissions: Map<string, boolean>
 ) => {
-  return problemData.map((x: any) => {
-    let obj: any = {};
+  return problemData.map((x) => {
+    const obj: { key: string; [column: string]: ReactNode } = {
+      key: String(x.id),
+    };
     let contestId = x.id;
-    obj.key = String(contestId);
     let contestName = x.name;
     let problems = x.problems;
 
@@ -88,8 +91,8 @@ export const makeContestTable = (
     let mp: Map<string, number> = new Map();
 
     if (problems !== null) {
-      problems.forEach((e: any) => {
-        const t = submissions!.get(String(x.id) + String(e.index));
+      problems.forEach((e) => {
+        const t = submissions.get(String(x.id) + String(e.index));
         isOk = isOk && (t === undefined ? false : t);
 
         let cnt = mp.get(e.index[0]);
@@ -122,14 +125,14 @@ export const makeContestTable = (
       return obj;
     }
 
-    problems.forEach((e: any) => {
+    problems.forEach((e) => {
       const ratingColorClass = isShowDifficulty
         ? getRatingColorClass(e.rating)
         : "difficulty-black";
       const problemId: string = e.index;
       const problemName: string = e.name;
 
-      const tmp = submissions!.get(contestId + problemId);
+      const tmp = submissions.get(contestId + problemId);
 
       let className: string =
         "cell-element cell-height-" + String(mp.get(e.index[0]));
@@ -159,12 +162,12 @@ export const makeContestTable = (
   });
 };
 
-let filterProblemsMap: Map<string, object[]> = new Map();
+let filterProblemsMap: Map<string, Contest[]> = new Map();
 
 export const filterProblems = (
   contestName: string,
-  allProblems: object[]
-): object[] => {
+  allProblems: Contest[]
+): Contest[] => {
   let problemData;
 
   let a = filterProblemsMap.get(contestName);
@@ -176,57 +179,57 @@ export const filterProblems = (
     problemData = allProblems;
     filterProblemsMap.set("All Contests", problemData);
   } else if (contestName === "Educational Codeforces Rounds") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Educational";
     });
     filterProblemsMap.set("Educational Codeforces Rounds", problemData);
   } else if (contestName === "Codeforces Global Rounds") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Global";
     });
     filterProblemsMap.set("Codeforces Global Rounds", problemData);
   } else if (contestName === "Div. 1 + Div. 2 Contests") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Div1 + Div2";
     });
     filterProblemsMap.set("Div. 1 + Div. 2 Contests", problemData);
   } else if (contestName === "Div. 1 Contests") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Div1";
     });
     filterProblemsMap.set("Div. 1 Contests", problemData);
   } else if (contestName === "Div. 2 Contests") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Div2";
     });
     filterProblemsMap.set("Div. 2 Contests", problemData);
   } else if (contestName === "Div. 3 Contests") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Div3";
     });
     filterProblemsMap.set("Div. 3 Contests", problemData);
   } else if (contestName === "Div. 4 Contests") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Div4";
     });
     filterProblemsMap.set("Div. 4 Contests", problemData);
   } else if (contestName === "Kotlin Heroes") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Kotlin";
     });
     filterProblemsMap.set("Kotlin Heroes", problemData);
   } else if (contestName === "ICPC") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "ICPC";
     });
     filterProblemsMap.set("ICPC", problemData);
   } else if (contestName === "Microsoft Q# Coding Contests") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Q#";
     });
     filterProblemsMap.set("Microsoft Q# Coding Contests", problemData);
   } else if (contestName === "Other Contests") {
-    problemData = allProblems.filter((obj: any) => {
+    problemData = allProblems.filter((obj) => {
       return obj.type === "Other";
     });
     filterProblemsMap.set("Other Contests", problemData);

@@ -1,5 +1,36 @@
 [
  {
+  "id": 2294,
+  "type": "Div2",
+  "name": "Codeforces Round 1139 (Div. 2)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Domino String"
+   },
+   {
+    "index": "B",
+    "name": "Koshary II"
+   },
+   {
+    "index": "C",
+    "name": "Double Split Experiment"
+   },
+   {
+    "index": "D",
+    "name": "Drama"
+   },
+   {
+    "index": "E",
+    "name": "Magnetic"
+   },
+   {
+    "index": "F",
+    "name": "Homecoming"
+   }
+  ]
+ },
+ {
   "id": 2292,
   "type": "Div3",
   "name": "Codeforces Round 1138 (Div. 3)",
@@ -142,27 +173,33 @@
   "problems": [
    {
     "index": "A",
-    "name": "Composite Permutation"
+    "name": "Composite Permutation",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Diverse String"
+    "name": "Diverse String",
+    "rating": 1100
    },
    {
     "index": "C",
-    "name": "Max Substitution"
+    "name": "Max Substitution",
+    "rating": 1400
    },
    {
     "index": "D",
-    "name": "Reverse Partition"
+    "name": "Reverse Partition",
+    "rating": 1800
    },
    {
     "index": "E",
-    "name": "Arithmetic Subarray"
+    "name": "Arithmetic Subarray",
+    "rating": 2500
    },
    {
     "index": "F",
-    "name": "Mooclear Reactor 3"
+    "name": "Mooclear Reactor 3",
+    "rating": 2600
    }
   ]
  },
@@ -216,27 +253,33 @@
   "problems": [
    {
     "index": "A",
-    "name": "Reverse and Double"
+    "name": "Reverse and Double",
+    "rating": 1400
    },
    {
     "index": "B",
-    "name": "Balanced Subsets"
+    "name": "Balanced Subsets",
+    "rating": 1700
    },
    {
     "index": "C",
-    "name": "Anti-Productive"
+    "name": "Anti-Productive",
+    "rating": 1800
    },
    {
     "index": "D",
-    "name": "Meta Graph"
+    "name": "Meta Graph",
+    "rating": 2300
    },
    {
     "index": "E",
-    "name": "Save Me!"
+    "name": "Save Me!",
+    "rating": 2800
    },
    {
     "index": "F",
-    "name": "The Stones of Nim"
+    "name": "The Stones of Nim",
+    "rating": 3400
    }
   ]
  },
@@ -247,27 +290,33 @@
   "problems": [
    {
     "index": "A",
-    "name": "Are They the Same?"
+    "name": "Are They the Same?",
+    "rating": 1000
    },
    {
     "index": "B",
-    "name": "Secret String Patterns"
+    "name": "Secret String Patterns",
+    "rating": 1000
    },
    {
     "index": "C",
-    "name": "Reverse and Double"
+    "name": "Reverse and Double",
+    "rating": 1400
    },
    {
     "index": "D",
-    "name": "Balanced Subsets"
+    "name": "Balanced Subsets",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Anti-Productive"
+    "name": "Anti-Productive",
+    "rating": 1800
    },
    {
     "index": "F",
-    "name": "Meta Graph"
+    "name": "Meta Graph",
+    "rating": 2300
    }
   ]
  },
@@ -278,35 +327,43 @@
   "problems": [
    {
     "index": "A1",
-    "name": "15K4JR3B (Easy Version)"
+    "name": "15K4JR3B (Easy Version)",
+    "rating": 800
    },
    {
     "index": "A2",
-    "name": "15K4JR3B (Hard Version)"
+    "name": "15K4JR3B (Hard Version)",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Introduction to the Niche Internet"
+    "name": "Introduction to the Niche Internet",
+    "rating": 1100
    },
    {
     "index": "C1",
-    "name": "Disgusting + GCD (Constructive Version)"
+    "name": "Disgusting + GCD (Constructive Version)",
+    "rating": 1300
    },
    {
     "index": "C2",
-    "name": "Disgusting + GCD (Checker Version)"
+    "name": "Disgusting + GCD (Checker Version)",
+    "rating": 1700
    },
    {
     "index": "D",
-    "name": "The Theorem of Two Cans"
+    "name": "The Theorem of Two Cans",
+    "rating": 2000
    },
    {
     "index": "E",
-    "name": "My Mind Is Going"
+    "name": "My Mind Is Going",
+    "rating": 2700
    },
    {
     "index": "F",
-    "name": "Fun Times"
+    "name": "Fun Times",
+    "rating": 2700
    }
   ]
  },
@@ -317,31 +374,38 @@
   "problems": [
    {
     "index": "A",
-    "name": "Numbers on the Board"
+    "name": "Numbers on the Board",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Rhythmic String"
+    "name": "Rhythmic String",
+    "rating": 800
    },
    {
     "index": "C",
-    "name": "Big XOR"
+    "name": "Big XOR",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Black, Gray and White"
+    "name": "Black, Gray and White",
+    "rating": 1500
    },
    {
     "index": "E",
-    "name": "Partition of a Binary String"
+    "name": "Partition of a Binary String",
+    "rating": 1900
    },
    {
     "index": "F",
-    "name": "Minimize the Graph"
+    "name": "Minimize the Graph",
+    "rating": 2300
    },
    {
     "index": "G",
-    "name": "Order Statistics on the Graph"
+    "name": "Order Statistics on the Graph",
+    "rating": 2700
    }
   ]
  },
@@ -352,31 +416,38 @@
   "problems": [
    {
     "index": "A",
-    "name": "Fraction and Six"
+    "name": "Fraction and Six",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Stakes and Shapes"
+    "name": "Stakes and Shapes",
+    "rating": 800
    },
    {
     "index": "C",
-    "name": "Math and Physics"
+    "name": "Math and Physics",
+    "rating": 1000
    },
    {
     "index": "D",
-    "name": "Lock and Unlock"
+    "name": "Lock and Unlock",
+    "rating": 1200
    },
    {
     "index": "E",
-    "name": "Swap and Negate"
+    "name": "Swap and Negate",
+    "rating": 1400
    },
    {
     "index": "F",
-    "name": "Modulo and Counting"
+    "name": "Modulo and Counting",
+    "rating": 1900
    },
    {
     "index": "G",
-    "name": "0s and 1s"
+    "name": "0s and 1s",
+    "rating": 2200
    }
   ]
  },
@@ -387,31 +458,38 @@
   "problems": [
    {
     "index": "A",
-    "name": "Maximize One MEX"
+    "name": "Maximize One MEX",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Frogs Jump"
+    "name": "Frogs Jump",
+    "rating": 1000
    },
    {
     "index": "C",
-    "name": "Yet Another Black Cell Problem"
+    "name": "Yet Another Black Cell Problem",
+    "rating": 1300
    },
    {
     "index": "D",
-    "name": "Connecting the Conflicts"
+    "name": "Connecting the Conflicts",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Memory Cell Interception"
+    "name": "Memory Cell Interception",
+    "rating": 2100
    },
    {
     "index": "F",
-    "name": "Tree Reduction Game"
+    "name": "Tree Reduction Game",
+    "rating": 2300
    },
    {
     "index": "G",
-    "name": "Ranges"
+    "name": "Ranges",
+    "rating": 2400
    }
   ]
  },
@@ -422,31 +500,38 @@
   "problems": [
    {
     "index": "A",
-    "name": "Subset Selecting"
+    "name": "Subset Selecting",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Sequence Decreasing"
+    "name": "Sequence Decreasing",
+    "rating": 900
    },
    {
     "index": "C",
-    "name": "Edge Addeleting"
+    "name": "Edge Addeleting",
+    "rating": 1300
    },
    {
     "index": "D1",
-    "name": "Number Operating (Easy Version)"
+    "name": "Number Operating (Easy Version)",
+    "rating": 1700
    },
    {
     "index": "D2",
-    "name": "Number Operating (Hard Version)"
+    "name": "Number Operating (Hard Version)",
+    "rating": 2300
    },
    {
     "index": "E",
-    "name": "Tree Guessing"
+    "name": "Tree Guessing",
+    "rating": 2400
    },
    {
     "index": "F",
-    "name": "Token Re-Moving"
+    "name": "Token Re-Moving",
+    "rating": 2400
    }
   ]
  },
@@ -61360,7 +61445,7 @@
    {
     "index": "B",
     "name": "\u041e\u0448\u0438\u0431\u043a\u0430 \u043f\u0435\u0440\u0435\u0434\u0430\u0447\u0438 \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u044f",
-    "rating": 1500
+    "rating": 1400
    }
   ]
  },

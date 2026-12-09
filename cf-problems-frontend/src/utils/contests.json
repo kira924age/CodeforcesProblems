@@ -1,5 +1,91 @@
 [
  {
+  "id": 2282,
+  "type": "Kotlin",
+  "name": "Kotlin Heroes: Episode 15",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Nearest Exit"
+   },
+   {
+    "index": "B",
+    "name": "Subscription Extensions"
+   },
+   {
+    "index": "C",
+    "name": "White Regions"
+   },
+   {
+    "index": "D",
+    "name": "Exchange Log"
+   },
+   {
+    "index": "E",
+    "name": "Semester"
+   },
+   {
+    "index": "F",
+    "name": "Beacons"
+   },
+   {
+    "index": "G",
+    "name": "Exam Preparation"
+   },
+   {
+    "index": "H",
+    "name": "Minimum Initial String"
+   },
+   {
+    "index": "I",
+    "name": "Devices on a Circle"
+   },
+   {
+    "index": "J",
+    "name": "Shifting Points"
+   }
+  ]
+ },
+ {
+  "id": 2286,
+  "type": "Kotlin",
+  "name": "Kotlin Heroes: Practice 15",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Minutes Before the New Year"
+   },
+   {
+    "index": "B",
+    "name": "Diverse Strings"
+   },
+   {
+    "index": "C",
+    "name": "Array Stabilization"
+   },
+   {
+    "index": "D",
+    "name": "Berland Poker"
+   },
+   {
+    "index": "E",
+    "name": "Accordion"
+   },
+   {
+    "index": "F",
+    "name": "Polycarp's New Job"
+   },
+   {
+    "index": "G",
+    "name": "Cover it!"
+   },
+   {
+    "index": "H",
+    "name": "N Problems During K Days"
+   }
+  ]
+ },
+ {
   "id": 2294,
   "type": "Div2",
   "name": "Codeforces Round 1139 (Div. 2)",

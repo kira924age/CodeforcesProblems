@@ -1,5 +1,40 @@
 [
  {
+  "id": 2295,
+  "type": "Div3",
+  "name": "Codeforces Round 1140 (Div. 3)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Keys and Lockers"
+   },
+   {
+    "index": "B",
+    "name": "Banana Boxes"
+   },
+   {
+    "index": "C",
+    "name": "Tedious Problem"
+   },
+   {
+    "index": "D",
+    "name": "Big Jumps"
+   },
+   {
+    "index": "E",
+    "name": "Division Path"
+   },
+   {
+    "index": "F",
+    "name": "Monkey Jumps"
+   },
+   {
+    "index": "G",
+    "name": "Shortest Statement Ever"
+   }
+  ]
+ },
+ {
   "id": 2282,
   "type": "Kotlin",
   "name": "Kotlin Heroes: Episode 15",

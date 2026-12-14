@@ -1,5 +1,64 @@
 [
  {
+  "id": 2296,
+  "type": "ICPC",
+  "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Arcade Lights"
+   },
+   {
+    "index": "B",
+    "name": "Broken Log"
+   },
+   {
+    "index": "C",
+    "name": "Cactus Oracle"
+   },
+   {
+    "index": "D",
+    "name": "DevOps Best Practices 2"
+   },
+   {
+    "index": "E",
+    "name": "Enchanted Typewriter"
+   },
+   {
+    "index": "F",
+    "name": "Final Answer"
+   },
+   {
+    "index": "G",
+    "name": "Garland Giveaway"
+   },
+   {
+    "index": "H",
+    "name": "Hannibal's Hammocks"
+   },
+   {
+    "index": "I",
+    "name": "Ice Skating"
+   },
+   {
+    "index": "J",
+    "name": "Janus's Lock"
+   },
+   {
+    "index": "K",
+    "name": "Kirino's Patrol"
+   },
+   {
+    "index": "L",
+    "name": "Library of Infinity"
+   },
+   {
+    "index": "M",
+    "name": "Matching Skies"
+   }
+  ]
+ },
+ {
   "id": 2295,
   "type": "Div3",
   "name": "Codeforces Round 1140 (Div. 3)",

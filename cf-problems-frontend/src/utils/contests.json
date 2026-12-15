@@ -1,5 +1,71 @@
 [
  {
+  "id": 2297,
+  "type": "Div2",
+  "name": "Codeforces Round 1141 (Div. 2)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Insert a Number"
+   },
+   {
+    "index": "B",
+    "name": "Cut by GCD"
+   },
+   {
+    "index": "C",
+    "name": "MEX and XOR"
+   },
+   {
+    "index": "D1",
+    "name": "Add and Protect (easy version)"
+   },
+   {
+    "index": "D2",
+    "name": "Add and Protect (hard version)"
+   },
+   {
+    "index": "E",
+    "name": "Array Generator"
+   },
+   {
+    "index": "F",
+    "name": "Left Right, Right Left..."
+   }
+  ]
+ },
+ {
+  "id": 2293,
+  "type": "Educational",
+  "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Sticky Key"
+   },
+   {
+    "index": "B",
+    "name": "Divisibility and XOR"
+   },
+   {
+    "index": "C",
+    "name": "Suitable Pairs"
+   },
+   {
+    "index": "D",
+    "name": "Weight of All Permutations"
+   },
+   {
+    "index": "E",
+    "name": "Subsegment Inversion"
+   },
+   {
+    "index": "F",
+    "name": "Minus 1 and Minus 2"
+   }
+  ]
+ },
+ {
   "id": 2296,
   "type": "ICPC",
   "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",

@@ -1,5 +1,11 @@
 [
  {
+  "id": 2299,
+  "type": "ICPC",
+  "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+  "problems": []
+ },
+ {
   "id": 2297,
   "type": "Div2",
   "name": "Codeforces Round 1141 (Div. 2)",

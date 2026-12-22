@@ -3,7 +3,64 @@
   "id": 2299,
   "type": "ICPC",
   "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-  "problems": []
+  "problems": [
+   {
+    "index": "A",
+    "name": "Messy Candles"
+   },
+   {
+    "index": "B",
+    "name": "Bead Necklaces"
+   },
+   {
+    "index": "C",
+    "name": "Railway Modernization"
+   },
+   {
+    "index": "D",
+    "name": "Night Tours"
+   },
+   {
+    "index": "E",
+    "name": "Good Order"
+   },
+   {
+    "index": "F",
+    "name": "Connect the Dots"
+   },
+   {
+    "index": "G",
+    "name": "Christmas Tree Decoration"
+   },
+   {
+    "index": "H",
+    "name": "Harry Doing Pottery"
+   },
+   {
+    "index": "I",
+    "name": "The Hole Story"
+   },
+   {
+    "index": "J",
+    "name": "Ranking LLMs"
+   },
+   {
+    "index": "K",
+    "name": "Lily Pads"
+   },
+   {
+    "index": "L",
+    "name": "Packing Hats"
+   },
+   {
+    "index": "M",
+    "name": "Cable Car Survey"
+   },
+   {
+    "index": "N",
+    "name": "Convex Frogs"
+   }
+  ]
  },
  {
   "id": 2297,

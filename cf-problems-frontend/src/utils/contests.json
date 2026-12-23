@@ -1,5 +1,153 @@
 [
  {
+  "id": 2302,
+  "type": "Div1",
+  "name": "Codeforces Round 1142 (Div. 1)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Ooowl"
+   },
+   {
+    "index": "B",
+    "name": "Monkey on Trees (Hard Version)"
+   },
+   {
+    "index": "C",
+    "name": "Respected Bosses"
+   },
+   {
+    "index": "D1",
+    "name": "Second Derivative (Permutation)"
+   },
+   {
+    "index": "D2",
+    "name": "Second Derivative (Arbitrary Array)"
+   },
+   {
+    "index": "E",
+    "name": "Acyclic to Acyclic"
+   },
+   {
+    "index": "F1",
+    "name": "Unique Bid Auction (Easy Version)"
+   },
+   {
+    "index": "F2",
+    "name": "Unique Bid Auction (Hard Version)"
+   },
+   {
+    "index": "G",
+    "name": "Reversing Tree Edges"
+   },
+   {
+    "index": "H",
+    "name": "Scales Game"
+   }
+  ]
+ },
+ {
+  "id": 2303,
+  "type": "Div2",
+  "name": "Codeforces Round 1142 (Div. 2)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "The Last Piece"
+   },
+   {
+    "index": "B",
+    "name": "Ooowl"
+   },
+   {
+    "index": "C",
+    "name": "One-Step Shuffle"
+   },
+   {
+    "index": "D1",
+    "name": "Monkey on Trees (Easy Version)"
+   },
+   {
+    "index": "D2",
+    "name": "Monkey on Trees (Hard Version)"
+   },
+   {
+    "index": "E",
+    "name": "Respected Bosses"
+   },
+   {
+    "index": "F1",
+    "name": "Second Derivative (Permutation)"
+   },
+   {
+    "index": "F2",
+    "name": "Second Derivative (Arbitrary Array)"
+   },
+   {
+    "index": "G",
+    "name": "Acyclic to Acyclic"
+   }
+  ]
+ },
+ {
+  "id": 2304,
+  "type": "Div3",
+  "name": "Codeforces Round 1142 (Div. 3)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Tired Knights"
+   },
+   {
+    "index": "B",
+    "name": "The Last Piece"
+   },
+   {
+    "index": "C",
+    "name": "Minimum Difference"
+   },
+   {
+    "index": "D",
+    "name": "Ooowl"
+   },
+   {
+    "index": "E",
+    "name": "One-Step Shuffle"
+   },
+   {
+    "index": "F1",
+    "name": "Monkey on Trees (Easy Version)"
+   },
+   {
+    "index": "F2",
+    "name": "Monkey on Trees (Hard Version)"
+   },
+   {
+    "index": "G1",
+    "name": "Second Derivative (Permutation, Small Constraints)"
+   },
+   {
+    "index": "G2",
+    "name": "Second Derivative (Permutation)"
+   },
+   {
+    "index": "H",
+    "name": "Respected Bosses"
+   }
+  ]
+ },
+ {
+  "id": 2291,
+  "type": "ICPC",
+  "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Multi-Agent Collaboration Routing"
+   }
+  ]
+ },
+ {
   "id": 2299,
   "type": "ICPC",
   "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",

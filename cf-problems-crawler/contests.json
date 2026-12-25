@@ -1,5 +1,48 @@
 [
  {
+  "id": 2305,
+  "type": "Div3",
+  "name": "Codeforces Round 1143 (Div. 3)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Quiet-Hour Alarm"
+   },
+   {
+    "index": "B",
+    "name": "Stable Wall"
+   },
+   {
+    "index": "C",
+    "name": "Who Clapped?"
+   },
+   {
+    "index": "D",
+    "name": "Separate Lily Pads"
+   },
+   {
+    "index": "E",
+    "name": "No Trace"
+   },
+   {
+    "index": "F",
+    "name": "Tour Guides"
+   },
+   {
+    "index": "G1",
+    "name": "Leaf Fall and a Bird (Easy Version)"
+   },
+   {
+    "index": "G2",
+    "name": "Leaf Fall and a Bird (Hard Version)"
+   },
+   {
+    "index": "H",
+    "name": "Tool Rental"
+   }
+  ]
+ },
+ {
   "id": 2302,
   "type": "Div1",
   "name": "Codeforces Round 1142 (Div. 1)",

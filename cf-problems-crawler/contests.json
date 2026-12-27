@@ -1,5 +1,36 @@
 [
  {
+  "id": 2300,
+  "type": "Div2",
+  "name": "Codeforces Round 1144 (Div. 2)",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Blue Candies Only"
+   },
+   {
+    "index": "B",
+    "name": "Fish Love Bottle"
+   },
+   {
+    "index": "C",
+    "name": "Between Neighbors"
+   },
+   {
+    "index": "D",
+    "name": "As for Me, I Like Myself Very Much"
+   },
+   {
+    "index": "E",
+    "name": "Pochita the Rock!"
+   },
+   {
+    "index": "F",
+    "name": "Dead Explosion Permutation"
+   }
+  ]
+ },
+ {
   "id": 2305,
   "type": "Div3",
   "name": "Codeforces Round 1143 (Div. 3)",

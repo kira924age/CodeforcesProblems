@@ -326,27 +326,33 @@
   "problems": [
    {
     "index": "A",
-    "name": "Sticky Key"
+    "name": "Sticky Key",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Divisibility and XOR"
+    "name": "Divisibility and XOR",
+    "rating": 1000
    },
    {
     "index": "C",
-    "name": "Suitable Pairs"
+    "name": "Suitable Pairs",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "Weight of All Permutations"
+    "name": "Weight of All Permutations",
+    "rating": 1600
    },
    {
     "index": "E",
-    "name": "Subsegment Inversion"
+    "name": "Subsegment Inversion",
+    "rating": 2200
    },
    {
     "index": "F",
-    "name": "Minus 1 and Minus 2"
+    "name": "Minus 1 and Minus 2",
+    "rating": 2900
    }
   ]
  },
@@ -451,43 +457,53 @@
   "problems": [
    {
     "index": "A",
-    "name": "Nearest Exit"
+    "name": "Nearest Exit",
+    "rating": 1100
    },
    {
     "index": "B",
-    "name": "Subscription Extensions"
+    "name": "Subscription Extensions",
+    "rating": 1300
    },
    {
     "index": "C",
-    "name": "White Regions"
+    "name": "White Regions",
+    "rating": 1700
    },
    {
     "index": "D",
-    "name": "Exchange Log"
+    "name": "Exchange Log",
+    "rating": 1800
    },
    {
     "index": "E",
-    "name": "Semester"
+    "name": "Semester",
+    "rating": 2100
    },
    {
     "index": "F",
-    "name": "Beacons"
+    "name": "Beacons",
+    "rating": 2000
    },
    {
     "index": "G",
-    "name": "Exam Preparation"
+    "name": "Exam Preparation",
+    "rating": 2300
    },
    {
     "index": "H",
-    "name": "Minimum Initial String"
+    "name": "Minimum Initial String",
+    "rating": 2800
    },
    {
     "index": "I",
-    "name": "Devices on a Circle"
+    "name": "Devices on a Circle",
+    "rating": 2700
    },
    {
     "index": "J",
-    "name": "Shifting Points"
+    "name": "Shifting Points",
+    "rating": 3200
    }
   ]
  },
@@ -537,27 +553,33 @@
   "problems": [
    {
     "index": "A",
-    "name": "Domino String"
+    "name": "Domino String",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Koshary II"
+    "name": "Koshary II",
+    "rating": 800
    },
    {
     "index": "C",
-    "name": "Double Split Experiment"
+    "name": "Double Split Experiment",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "Drama"
+    "name": "Drama",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Magnetic"
+    "name": "Magnetic",
+    "rating": 2200
    },
    {
     "index": "F",
-    "name": "Homecoming"
+    "name": "Homecoming",
+    "rating": 2600
    }
   ]
  },
@@ -568,35 +590,43 @@
   "problems": [
    {
     "index": "A",
-    "name": "Picnic for Two"
+    "name": "Picnic for Two",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Grapefruit Juice"
+    "name": "Grapefruit Juice",
+    "rating": 800
    },
    {
     "index": "C",
-    "name": "Finding Shapes in the Clouds"
+    "name": "Finding Shapes in the Clouds",
+    "rating": 1000
    },
    {
     "index": "D",
-    "name": "Unexpected Precipitation"
+    "name": "Unexpected Precipitation",
+    "rating": 1200
    },
    {
     "index": "E",
-    "name": "Blush"
+    "name": "Blush",
+    "rating": 1600
    },
    {
     "index": "F",
-    "name": "Pink-Black"
+    "name": "Pink-Black",
+    "rating": 1900
    },
    {
     "index": "G",
-    "name": "Soft Memories"
+    "name": "Soft Memories",
+    "rating": 1900
    },
    {
     "index": "H",
-    "name": "Missed Call"
+    "name": "Missed Call",
+    "rating": 2200
    }
   ]
  },
@@ -607,27 +637,33 @@
   "problems": [
    {
     "index": "A",
-    "name": "Problem from Dolgoderevenskoye"
+    "name": "Problem from Dolgoderevenskoye",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Problem from Chebarkul"
+    "name": "Problem from Chebarkul",
+    "rating": 900
    },
    {
     "index": "C",
-    "name": "Problem from Ust-Katav"
+    "name": "Problem from Ust-Katav",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "Problem from Yuzhnouralsk"
+    "name": "Problem from Yuzhnouralsk",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "The Problem from Silach"
+    "name": "The Problem from Silach",
+    "rating": 2000
    },
    {
     "index": "F",
-    "name": "Problem from Malinovka"
+    "name": "Problem from Malinovka",
+    "rating": 2400
    }
   ]
  },
@@ -638,31 +674,38 @@
   "problems": [
    {
     "index": "A1",
-    "name": "Yukari Yakumo and the Boundary Stones (Easy Version)"
+    "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+    "rating": 1000
    },
    {
     "index": "A2",
-    "name": "Yukari Yakumo and the Boundary Stones (Hard Version)"
+    "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
+    "rating": 1600
    },
    {
     "index": "B",
-    "name": "Satori Komeiji and the Metro"
+    "name": "Satori Komeiji and the Metro",
+    "rating": 1700
    },
    {
     "index": "C",
-    "name": "Cirno and the Math Problem"
+    "name": "Cirno and the Math Problem",
+    "rating": 2300
    },
    {
     "index": "D",
-    "name": "Patchouli Knowledge and the String"
+    "name": "Patchouli Knowledge and the String",
+    "rating": 2700
    },
    {
     "index": "E1",
-    "name": "Marisa Kirisame and the Game (Easy Version)"
+    "name": "Marisa Kirisame and the Game (Easy Version)",
+    "rating": 3400
    },
    {
     "index": "E2",
-    "name": "Marisa Kirisame and the Game (Hard Version)"
+    "name": "Marisa Kirisame and the Game (Hard Version)",
+    "rating": 3500
    }
   ]
  },
@@ -673,27 +716,33 @@
   "problems": [
    {
     "index": "A",
-    "name": "Youmu Konpaku and the Duel"
+    "name": "Youmu Konpaku and the Duel",
+    "rating": 800
    },
    {
     "index": "B1",
-    "name": "Yukari Yakumo and the Boundary Stones (Easy Version)"
+    "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+    "rating": 1000
    },
    {
     "index": "B2",
-    "name": "Yukari Yakumo and the Boundary Stones (Hard Version)"
+    "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
+    "rating": 1600
    },
    {
     "index": "C",
-    "name": "Reimu Hakurei and the Youkai"
+    "name": "Reimu Hakurei and the Youkai",
+    "rating": 1200
    },
    {
     "index": "D",
-    "name": "Satori Komeiji and the Metro"
+    "name": "Satori Komeiji and the Metro",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Cirno and the Math Problem"
+    "name": "Cirno and the Math Problem",
+    "rating": 2300
    }
   ]
  },
@@ -741,39 +790,48 @@
   "problems": [
    {
     "index": "A",
-    "name": "Three Piles"
+    "name": "Three Piles",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Stubborn Pen"
+    "name": "Stubborn Pen",
+    "rating": 800
    },
    {
     "index": "C",
-    "name": "Books on a Shelf"
+    "name": "Books on a Shelf",
+    "rating": 900
    },
    {
     "index": "D",
-    "name": "Letters Down"
+    "name": "Letters Down",
+    "rating": 1100
    },
    {
     "index": "E",
-    "name": "Avalanche"
+    "name": "Avalanche",
+    "rating": 1300
    },
    {
     "index": "F",
-    "name": "Value Counters"
+    "name": "Value Counters",
+    "rating": 1600
    },
    {
     "index": "G1",
-    "name": "Lakeside Trail (Easy Version)"
+    "name": "Lakeside Trail (Easy Version)",
+    "rating": 1700
    },
    {
     "index": "G2",
-    "name": "Lakeside Trail (Hard Version)"
+    "name": "Lakeside Trail (Hard Version)",
+    "rating": 1900
    },
    {
     "index": "H",
-    "name": "Extra Road"
+    "name": "Extra Road",
+    "rating": 1700
    }
   ]
  },

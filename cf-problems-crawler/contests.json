@@ -1,32 +1,90 @@
 [
  {
+  "id": 2301,
+  "type": "Other",
+  "name": "Good Bye 2026",
+  "problems": [
+   {
+    "index": "A",
+    "name": "Deletion Game",
+    "rating": 800
+   },
+   {
+    "index": "B",
+    "name": "Eating Contest",
+    "rating": 800
+   },
+   {
+    "index": "C",
+    "name": "Learning Bitwise Operations",
+    "rating": 1300
+   },
+   {
+    "index": "D",
+    "name": "Blackboards",
+    "rating": 1200
+   },
+   {
+    "index": "E",
+    "name": "Mooclear War",
+    "rating": 1600
+   },
+   {
+    "index": "F",
+    "name": "Prefix Pandemonium",
+    "rating": 2200
+   },
+   {
+    "index": "G",
+    "name": "GCD Sorting",
+    "rating": 2400
+   },
+   {
+    "index": "H",
+    "name": "Eating Contest II",
+    "rating": 2700
+   },
+   {
+    "index": "I",
+    "name": "Circular Team Trades",
+    "rating": 2300
+   }
+  ]
+ },
+ {
   "id": 2300,
   "type": "Div2",
   "name": "Codeforces Round 1144 (Div. 2)",
   "problems": [
    {
     "index": "A",
-    "name": "Blue Candies Only"
+    "name": "Blue Candies Only",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Fish Love Bottle"
+    "name": "Fish Love Bottle",
+    "rating": 900
    },
    {
     "index": "C",
-    "name": "Between Neighbors"
+    "name": "Between Neighbors",
+    "rating": 1400
    },
    {
     "index": "D",
-    "name": "As for Me, I Like Myself Very Much"
+    "name": "As for Me, I Like Myself Very Much",
+    "rating": 1500
    },
    {
     "index": "E",
-    "name": "Pochita the Rock!"
+    "name": "Pochita the Rock!",
+    "rating": 1900
    },
    {
     "index": "F",
-    "name": "Dead Explosion Permutation"
+    "name": "Dead Explosion Permutation",
+    "rating": 2400
    }
   ]
  },
@@ -37,39 +95,48 @@
   "problems": [
    {
     "index": "A",
-    "name": "Quiet-Hour Alarm"
+    "name": "Quiet-Hour Alarm",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Stable Wall"
+    "name": "Stable Wall",
+    "rating": 800
    },
    {
     "index": "C",
-    "name": "Who Clapped?"
+    "name": "Who Clapped?",
+    "rating": 1000
    },
    {
     "index": "D",
-    "name": "Separate Lily Pads"
+    "name": "Separate Lily Pads",
+    "rating": 1300
    },
    {
     "index": "E",
-    "name": "No Trace"
+    "name": "No Trace",
+    "rating": 1400
    },
    {
     "index": "F",
-    "name": "Tour Guides"
+    "name": "Tour Guides",
+    "rating": 1600
    },
    {
     "index": "G1",
-    "name": "Leaf Fall and a Bird (Easy Version)"
+    "name": "Leaf Fall and a Bird (Easy Version)",
+    "rating": 1700
    },
    {
     "index": "G2",
-    "name": "Leaf Fall and a Bird (Hard Version)"
+    "name": "Leaf Fall and a Bird (Hard Version)",
+    "rating": 1800
    },
    {
     "index": "H",
-    "name": "Tool Rental"
+    "name": "Tool Rental",
+    "rating": 2200
    }
   ]
  },
@@ -80,43 +147,53 @@
   "problems": [
    {
     "index": "A",
-    "name": "Ooowl"
+    "name": "Ooowl",
+    "rating": 1100
    },
    {
     "index": "B",
-    "name": "Monkey on Trees (Hard Version)"
+    "name": "Monkey on Trees (Hard Version)",
+    "rating": 1700
    },
    {
     "index": "C",
-    "name": "Respected Bosses"
+    "name": "Respected Bosses",
+    "rating": 2100
    },
    {
     "index": "D1",
-    "name": "Second Derivative (Permutation)"
+    "name": "Second Derivative (Permutation)",
+    "rating": 2100
    },
    {
     "index": "D2",
-    "name": "Second Derivative (Arbitrary Array)"
+    "name": "Second Derivative (Arbitrary Array)",
+    "rating": 2500
    },
    {
     "index": "E",
-    "name": "Acyclic to Acyclic"
+    "name": "Acyclic to Acyclic",
+    "rating": 2300
    },
    {
     "index": "F1",
-    "name": "Unique Bid Auction (Easy Version)"
+    "name": "Unique Bid Auction (Easy Version)",
+    "rating": 2900
    },
    {
     "index": "F2",
-    "name": "Unique Bid Auction (Hard Version)"
+    "name": "Unique Bid Auction (Hard Version)",
+    "rating": 3200
    },
    {
     "index": "G",
-    "name": "Reversing Tree Edges"
+    "name": "Reversing Tree Edges",
+    "rating": 3300
    },
    {
     "index": "H",
-    "name": "Scales Game"
+    "name": "Scales Game",
+    "rating": 3400
    }
   ]
  },
@@ -127,39 +204,48 @@
   "problems": [
    {
     "index": "A",
-    "name": "The Last Piece"
+    "name": "The Last Piece",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Ooowl"
+    "name": "Ooowl",
+    "rating": 1100
    },
    {
     "index": "C",
-    "name": "One-Step Shuffle"
+    "name": "One-Step Shuffle",
+    "rating": 1300
    },
    {
     "index": "D1",
-    "name": "Monkey on Trees (Easy Version)"
+    "name": "Monkey on Trees (Easy Version)",
+    "rating": 1400
    },
    {
     "index": "D2",
-    "name": "Monkey on Trees (Hard Version)"
+    "name": "Monkey on Trees (Hard Version)",
+    "rating": 1700
    },
    {
     "index": "E",
-    "name": "Respected Bosses"
+    "name": "Respected Bosses",
+    "rating": 2100
    },
    {
     "index": "F1",
-    "name": "Second Derivative (Permutation)"
+    "name": "Second Derivative (Permutation)",
+    "rating": 2100
    },
    {
     "index": "F2",
-    "name": "Second Derivative (Arbitrary Array)"
+    "name": "Second Derivative (Arbitrary Array)",
+    "rating": 2500
    },
    {
     "index": "G",
-    "name": "Acyclic to Acyclic"
+    "name": "Acyclic to Acyclic",
+    "rating": 2300
    }
   ]
  },
@@ -170,43 +256,53 @@
   "problems": [
    {
     "index": "A",
-    "name": "Tired Knights"
+    "name": "Tired Knights",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "The Last Piece"
+    "name": "The Last Piece",
+    "rating": 800
    },
    {
     "index": "C",
-    "name": "Minimum Difference"
+    "name": "Minimum Difference",
+    "rating": 900
    },
    {
     "index": "D",
-    "name": "Ooowl"
+    "name": "Ooowl",
+    "rating": 1100
    },
    {
     "index": "E",
-    "name": "One-Step Shuffle"
+    "name": "One-Step Shuffle",
+    "rating": 1300
    },
    {
     "index": "F1",
-    "name": "Monkey on Trees (Easy Version)"
+    "name": "Monkey on Trees (Easy Version)",
+    "rating": 1400
    },
    {
     "index": "F2",
-    "name": "Monkey on Trees (Hard Version)"
+    "name": "Monkey on Trees (Hard Version)",
+    "rating": 1700
    },
    {
     "index": "G1",
-    "name": "Second Derivative (Permutation, Small Constraints)"
+    "name": "Second Derivative (Permutation, Small Constraints)",
+    "rating": 1900
    },
    {
     "index": "G2",
-    "name": "Second Derivative (Permutation)"
+    "name": "Second Derivative (Permutation)",
+    "rating": 2100
    },
    {
     "index": "H",
-    "name": "Respected Bosses"
+    "name": "Respected Bosses",
+    "rating": 2100
    }
   ]
  },
@@ -228,59 +324,73 @@
   "problems": [
    {
     "index": "A",
-    "name": "Messy Candles"
+    "name": "Messy Candles",
+    "rating": 1400
    },
    {
     "index": "B",
-    "name": "Bead Necklaces"
+    "name": "Bead Necklaces",
+    "rating": 1800
    },
    {
     "index": "C",
-    "name": "Railway Modernization"
+    "name": "Railway Modernization",
+    "rating": 2000
    },
    {
     "index": "D",
-    "name": "Night Tours"
+    "name": "Night Tours",
+    "rating": 2400
    },
    {
     "index": "E",
-    "name": "Good Order"
+    "name": "Good Order",
+    "rating": 1000
    },
    {
     "index": "F",
-    "name": "Connect the Dots"
+    "name": "Connect the Dots",
+    "rating": 2600
    },
    {
     "index": "G",
-    "name": "Christmas Tree Decoration"
+    "name": "Christmas Tree Decoration",
+    "rating": 2600
    },
    {
     "index": "H",
-    "name": "Harry Doing Pottery"
+    "name": "Harry Doing Pottery",
+    "rating": 2700
    },
    {
     "index": "I",
-    "name": "The Hole Story"
+    "name": "The Hole Story",
+    "rating": 1700
    },
    {
     "index": "J",
-    "name": "Ranking LLMs"
+    "name": "Ranking LLMs",
+    "rating": 1500
    },
    {
     "index": "K",
-    "name": "Lily Pads"
+    "name": "Lily Pads",
+    "rating": 2000
    },
    {
     "index": "L",
-    "name": "Packing Hats"
+    "name": "Packing Hats",
+    "rating": 1600
    },
    {
     "index": "M",
-    "name": "Cable Car Survey"
+    "name": "Cable Car Survey",
+    "rating": 2500
    },
    {
     "index": "N",
-    "name": "Convex Frogs"
+    "name": "Convex Frogs",
+    "rating": 2300
    }
   ]
  },
@@ -291,31 +401,38 @@
   "problems": [
    {
     "index": "A",
-    "name": "Insert a Number"
+    "name": "Insert a Number",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Cut by GCD"
+    "name": "Cut by GCD",
+    "rating": 1100
    },
    {
     "index": "C",
-    "name": "MEX and XOR"
+    "name": "MEX and XOR",
+    "rating": 1200
    },
    {
     "index": "D1",
-    "name": "Add and Protect (easy version)"
+    "name": "Add and Protect (easy version)",
+    "rating": 1600
    },
    {
     "index": "D2",
-    "name": "Add and Protect (hard version)"
+    "name": "Add and Protect (hard version)",
+    "rating": 1900
    },
    {
     "index": "E",
-    "name": "Array Generator"
+    "name": "Array Generator",
+    "rating": 2400
    },
    {
     "index": "F",
-    "name": "Left Right, Right Left..."
+    "name": "Left Right, Right Left...",
+    "rating": 2600
    }
   ]
  },
@@ -363,55 +480,68 @@
   "problems": [
    {
     "index": "A",
-    "name": "Arcade Lights"
+    "name": "Arcade Lights",
+    "rating": 1800
    },
    {
     "index": "B",
-    "name": "Broken Log"
+    "name": "Broken Log",
+    "rating": 2300
    },
    {
     "index": "C",
-    "name": "Cactus Oracle"
+    "name": "Cactus Oracle",
+    "rating": 3000
    },
    {
     "index": "D",
-    "name": "DevOps Best Practices 2"
+    "name": "DevOps Best Practices 2",
+    "rating": 1000
    },
    {
     "index": "E",
-    "name": "Enchanted Typewriter"
+    "name": "Enchanted Typewriter",
+    "rating": 1300
    },
    {
     "index": "F",
-    "name": "Final Answer"
+    "name": "Final Answer",
+    "rating": 1500
    },
    {
     "index": "G",
-    "name": "Garland Giveaway"
+    "name": "Garland Giveaway",
+    "rating": 1900
    },
    {
     "index": "H",
-    "name": "Hannibal's Hammocks"
+    "name": "Hannibal's Hammocks",
+    "rating": 2200
    },
    {
     "index": "I",
-    "name": "Ice Skating"
+    "name": "Ice Skating",
+    "rating": 2300
    },
    {
     "index": "J",
-    "name": "Janus's Lock"
+    "name": "Janus's Lock",
+    "rating": 3100
    },
    {
     "index": "K",
-    "name": "Kirino's Patrol"
+    "name": "Kirino's Patrol",
+    "rating": 3100
    },
    {
     "index": "L",
-    "name": "Library of Infinity"
+    "name": "Library of Infinity",
+    "rating": 3100
    },
    {
     "index": "M",
-    "name": "Matching Skies"
+    "name": "Matching Skies",
+    "rating": 2000
    }
   ]
  },
@@ -422,31 +552,38 @@
   "problems": [
    {
     "index": "A",
-    "name": "Keys and Lockers"
+    "name": "Keys and Lockers",
+    "rating": 800
    },
    {
     "index": "B",
-    "name": "Banana Boxes"
+    "name": "Banana Boxes",
+    "rating": 800
    },
    {
     "index": "C",
-    "name": "Tedious Problem"
+    "name": "Tedious Problem",
+    "rating": 900
    },
    {
     "index": "D",
-    "name": "Big Jumps"
+    "name": "Big Jumps",
+    "rating": 1100
    },
    {
     "index": "E",
-    "name": "Division Path"
+    "name": "Division Path",
+    "rating": 1300
    },
    {
     "index": "F",
-    "name": "Monkey Jumps"
+    "name": "Monkey Jumps",
+    "rating": 1800
    },
    {
     "index": "G",
-    "name": "Shortest Statement Ever"
+    "name": "Shortest Statement Ever",
+    "rating": 2100
    }
   ]
  },

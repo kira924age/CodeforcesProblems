@@ -22,12 +22,12 @@
    {
     "index": "D",
     "name": "Blackboards",
-    "rating": 1200
+    "rating": 1500
    },
    {
     "index": "E",
     "name": "Mooclear War",
-    "rating": 1600
+    "rating": 1700
    },
    {
     "index": "F",
@@ -37,17 +37,17 @@
    {
     "index": "G",
     "name": "GCD Sorting",
-    "rating": 2400
+    "rating": 2500
    },
    {
     "index": "H",
     "name": "Eating Contest II",
-    "rating": 2700
+    "rating": 2900
    },
    {
     "index": "I",
     "name": "Circular Team Trades",
-    "rating": 2300
+    "rating": 3500
    }
   ]
  },
@@ -69,12 +69,12 @@
    {
     "index": "C",
     "name": "Between Neighbors",
-    "rating": 1400
+    "rating": 1500
    },
    {
     "index": "D",
     "name": "As for Me, I Like Myself Very Much",
-    "rating": 1500
+    "rating": 1600
    },
    {
     "index": "E",
@@ -84,7 +84,7 @@
    {
     "index": "F",
     "name": "Dead Explosion Permutation",
-    "rating": 2400
+    "rating": 2700
    }
   ]
  },
@@ -136,7 +136,7 @@
    {
     "index": "H",
     "name": "Tool Rental",
-    "rating": 2200
+    "rating": 2300
    }
   ]
  },
@@ -148,7 +148,7 @@
    {
     "index": "A",
     "name": "Ooowl",
-    "rating": 1100
+    "rating": 1200
    },
    {
     "index": "B",
@@ -173,12 +173,12 @@
    {
     "index": "E",
     "name": "Acyclic to Acyclic",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "F1",
     "name": "Unique Bid Auction (Easy Version)",
-    "rating": 2900
+    "rating": 3000
    },
    {
     "index": "F2",
@@ -188,12 +188,12 @@
    {
     "index": "G",
     "name": "Reversing Tree Edges",
-    "rating": 3300
+    "rating": 3400
    },
    {
     "index": "H",
     "name": "Scales Game",
-    "rating": 3400
+    "rating": 3500
    }
   ]
  },
@@ -210,17 +210,17 @@
    {
     "index": "B",
     "name": "Ooowl",
-    "rating": 1100
+    "rating": 1200
    },
    {
     "index": "C",
     "name": "One-Step Shuffle",
-    "rating": 1300
+    "rating": 1400
    },
    {
     "index": "D1",
     "name": "Monkey on Trees (Easy Version)",
-    "rating": 1400
+    "rating": 1500
    },
    {
     "index": "D2",
@@ -245,7 +245,7 @@
    {
     "index": "G",
     "name": "Acyclic to Acyclic",
-    "rating": 2300
+    "rating": 2400
    }
   ]
  },
@@ -272,17 +272,17 @@
    {
     "index": "D",
     "name": "Ooowl",
-    "rating": 1100
+    "rating": 1200
    },
    {
     "index": "E",
     "name": "One-Step Shuffle",
-    "rating": 1300
+    "rating": 1400
    },
    {
     "index": "F1",
     "name": "Monkey on Trees (Easy Version)",
-    "rating": 1400
+    "rating": 1500
    },
    {
     "index": "F2",
@@ -325,17 +325,17 @@
    {
     "index": "A",
     "name": "Messy Candles",
-    "rating": 1400
+    "rating": 1500
    },
    {
     "index": "B",
     "name": "Bead Necklaces",
-    "rating": 1800
+    "rating": 1900
    },
    {
     "index": "C",
     "name": "Railway Modernization",
-    "rating": 2000
+    "rating": 2100
    },
    {
     "index": "D",
@@ -345,7 +345,7 @@
    {
     "index": "E",
     "name": "Good Order",
-    "rating": 1000
+    "rating": 1200
    },
    {
     "index": "F",
@@ -360,7 +360,7 @@
    {
     "index": "H",
     "name": "Harry Doing Pottery",
-    "rating": 2700
+    "rating": 2800
    },
    {
     "index": "I",
@@ -380,7 +380,7 @@
    {
     "index": "L",
     "name": "Packing Hats",
-    "rating": 1600
+    "rating": 1700
    },
    {
     "index": "M",
@@ -390,7 +390,7 @@
    {
     "index": "N",
     "name": "Convex Frogs",
-    "rating": 2300
+    "rating": 3500
    }
   ]
  },
@@ -402,7 +402,7 @@
    {
     "index": "A",
     "name": "Insert a Number",
-    "rating": 800
+    "rating": 900
    },
    {
     "index": "B",
@@ -422,17 +422,17 @@
    {
     "index": "D2",
     "name": "Add and Protect (hard version)",
-    "rating": 1900
+    "rating": 2000
    },
    {
     "index": "E",
     "name": "Array Generator",
-    "rating": 2400
+    "rating": 2500
    },
    {
     "index": "F",
     "name": "Left Right, Right Left...",
-    "rating": 2600
+    "rating": 2800
    }
   ]
  },
@@ -464,7 +464,7 @@
    {
     "index": "E",
     "name": "Subsegment Inversion",
-    "rating": 2200
+    "rating": 2300
    },
    {
     "index": "F",
@@ -486,7 +486,7 @@
    {
     "index": "B",
     "name": "Broken Log",
-    "rating": 2300
+    "rating": 2500
    },
    {
     "index": "C",
@@ -496,17 +496,17 @@
    {
     "index": "D",
     "name": "DevOps Best Practices 2",
-    "rating": 1000
+    "rating": 1200
    },
    {
     "index": "E",
     "name": "Enchanted Typewriter",
-    "rating": 1300
+    "rating": 1500
    },
    {
     "index": "F",
     "name": "Final Answer",
-    "rating": 1500
+    "rating": 1600
    },
    {
     "index": "G",
@@ -526,22 +526,22 @@
    {
     "index": "J",
     "name": "Janus's Lock",
-    "rating": 3100
+    "rating": 3200
    },
    {
     "index": "K",
     "name": "Kirino's Patrol",
-    "rating": 3100
+    "rating": 3200
    },
    {
     "index": "L",
     "name": "Library of Infinity",
-    "rating": 3100
+    "rating": 3200
    },
    {
     "index": "M",
     "name": "Matching Skies",
-    "rating": 2000
+    "rating": 2700
    }
   ]
  },
@@ -578,7 +578,7 @@
    {
     "index": "F",
     "name": "Monkey Jumps",
-    "rating": 1800
+    "rating": 1900
    },
    {
     "index": "G",
@@ -600,7 +600,7 @@
    {
     "index": "B",
     "name": "Subscription Extensions",
-    "rating": 1300
+    "rating": 1600
    },
    {
     "index": "C",
@@ -625,7 +625,7 @@
    {
     "index": "G",
     "name": "Exam Preparation",
-    "rating": 2300
+    "rating": 2500
    },
    {
     "index": "H",
@@ -635,7 +635,7 @@
    {
     "index": "I",
     "name": "Devices on a Circle",
-    "rating": 2700
+    "rating": 3000
    },
    {
     "index": "J",
@@ -706,17 +706,17 @@
    {
     "index": "D",
     "name": "Drama",
-    "rating": 1700
+    "rating": 1800
    },
    {
     "index": "E",
     "name": "Magnetic",
-    "rating": 2200
+    "rating": 2400
    },
    {
     "index": "F",
     "name": "Homecoming",
-    "rating": 2600
+    "rating": 2900
    }
   ]
  },
@@ -743,27 +743,27 @@
    {
     "index": "D",
     "name": "Unexpected Precipitation",
-    "rating": 1200
+    "rating": 1300
    },
    {
     "index": "E",
     "name": "Blush",
-    "rating": 1600
+    "rating": 1700
    },
    {
     "index": "F",
     "name": "Pink-Black",
-    "rating": 1900
+    "rating": 2000
    },
    {
     "index": "G",
     "name": "Soft Memories",
-    "rating": 1900
+    "rating": 2000
    },
    {
     "index": "H",
     "name": "Missed Call",
-    "rating": 2200
+    "rating": 2500
    }
   ]
  },
@@ -785,22 +785,22 @@
    {
     "index": "C",
     "name": "Problem from Ust-Katav",
-    "rating": 1200
+    "rating": 1300
    },
    {
     "index": "D",
     "name": "Problem from Yuzhnouralsk",
-    "rating": 1700
+    "rating": 1800
    },
    {
     "index": "E",
     "name": "The Problem from Silach",
-    "rating": 2000
+    "rating": 2100
    },
    {
     "index": "F",
     "name": "Problem from Malinovka",
-    "rating": 2400
+    "rating": 2500
    }
   ]
  },
@@ -827,7 +827,7 @@
    {
     "index": "C",
     "name": "Cirno and the Math Problem",
-    "rating": 2300
+    "rating": 2500
    },
    {
     "index": "D",
@@ -879,7 +879,7 @@
    {
     "index": "E",
     "name": "Cirno and the Math Problem",
-    "rating": 2300
+    "rating": 2500
    }
   ]
  },
@@ -916,7 +916,7 @@
    {
     "index": "F",
     "name": "Mooclear Reactor 3",
-    "rating": 2600
+    "rating": 2800
    }
   ]
  },
@@ -953,7 +953,7 @@
    {
     "index": "F",
     "name": "Value Counters",
-    "rating": 1600
+    "rating": 1700
    },
    {
     "index": "G1",
@@ -1000,12 +1000,12 @@
    {
     "index": "E",
     "name": "Save Me!",
-    "rating": 2800
+    "rating": 3000
    },
    {
     "index": "F",
     "name": "The Stones of Nim",
-    "rating": 3400
+    "rating": 3500
    }
   ]
  },
@@ -1059,7 +1059,7 @@
    {
     "index": "A2",
     "name": "15K4JR3B (Hard Version)",
-    "rating": 800
+    "rating": 900
    },
    {
     "index": "B",
@@ -1079,12 +1079,12 @@
    {
     "index": "D",
     "name": "The Theorem of Two Cans",
-    "rating": 2000
+    "rating": 2100
    },
    {
     "index": "E",
     "name": "My Mind Is Going",
-    "rating": 2700
+    "rating": 2800
    },
    {
     "index": "F",
@@ -1126,7 +1126,7 @@
    {
     "index": "F",
     "name": "Minimize the Graph",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "G",
@@ -1163,7 +1163,7 @@
    {
     "index": "E",
     "name": "Swap and Negate",
-    "rating": 1400
+    "rating": 1500
    },
    {
     "index": "F",
@@ -1185,7 +1185,7 @@
    {
     "index": "A",
     "name": "Maximize One MEX",
-    "rating": 800
+    "rating": 900
    },
    {
     "index": "B",
@@ -1195,7 +1195,7 @@
    {
     "index": "C",
     "name": "Yet Another Black Cell Problem",
-    "rating": 1300
+    "rating": 1400
    },
    {
     "index": "D",
@@ -1210,12 +1210,12 @@
    {
     "index": "F",
     "name": "Tree Reduction Game",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "G",
     "name": "Ranges",
-    "rating": 2400
+    "rating": 2500
    }
   ]
  },
@@ -1242,12 +1242,12 @@
    {
     "index": "D1",
     "name": "Number Operating (Easy Version)",
-    "rating": 1700
+    "rating": 1800
    },
    {
     "index": "D2",
     "name": "Number Operating (Hard Version)",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "E",
@@ -1289,7 +1289,7 @@
    {
     "index": "D2",
     "name": "Come Be My Friend, Don't Be So Scared (Hard Version)",
-    "rating": 2400
+    "rating": 2500
    },
    {
     "index": "E",
@@ -1351,12 +1351,12 @@
    {
     "index": "F",
     "name": "Permutation Coloring Game",
-    "rating": 2400
+    "rating": 2500
    },
    {
     "index": "G",
     "name": "Elimination of Players",
-    "rating": 2100
+    "rating": 2900
    }
   ]
  },
@@ -1368,27 +1368,27 @@
    {
     "index": "A",
     "name": "Lavencia Oranges",
-    "rating": 1300
+    "rating": 1400
    },
    {
     "index": "B",
     "name": "Robot Championship",
-    "rating": 1900
+    "rating": 2000
    },
    {
     "index": "C",
     "name": "Matrix Puzzle",
-    "rating": 2100
+    "rating": 2200
    },
    {
     "index": "D",
     "name": "Aura Battle",
-    "rating": 2600
+    "rating": 2700
    },
    {
     "index": "E",
     "name": "Six-Seven Bags",
-    "rating": 2900
+    "rating": 3000
    },
    {
     "index": "F",
@@ -1410,7 +1410,7 @@
    {
     "index": "B",
     "name": "Prefix",
-    "rating": 1100
+    "rating": 1200
    },
    {
     "index": "C",
@@ -1462,7 +1462,7 @@
    {
     "index": "E",
     "name": "Array Emptying",
-    "rating": 2100
+    "rating": 2200
    },
    {
     "index": "F",
@@ -1556,7 +1556,7 @@
    {
     "index": "D",
     "name": "AghaBalaSar and Hamed",
-    "rating": 2600
+    "rating": 2700
    },
    {
     "index": "E",
@@ -1645,12 +1645,12 @@
    {
     "index": "F2",
     "name": "XOR Transformations (Hard Version)",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "G",
     "name": "New LRT",
-    "rating": 2600
+    "rating": 2700
    }
   ]
  },
@@ -1798,7 +1798,7 @@
    {
     "index": "A2",
     "name": "Floor of MEX (Hard Version)",
-    "rating": 1800
+    "rating": 1900
    },
    {
     "index": "B",
@@ -1860,7 +1860,7 @@
    {
     "index": "F",
     "name": "Edge Three-Coloring",
-    "rating": 2500
+    "rating": 2600
    },
    {
     "index": "G",
@@ -1912,7 +1912,7 @@
    {
     "index": "H",
     "name": "Treasure Map Destruction (Counting Version)",
-    "rating": 2200
+    "rating": 2300
    }
   ]
  },
@@ -1934,7 +1934,7 @@
    {
     "index": "B2",
     "name": "Carrot Chopdown (Hard Version)",
-    "rating": 1600
+    "rating": 1800
    },
    {
     "index": "C",
@@ -1944,12 +1944,12 @@
    {
     "index": "D",
     "name": "Magic Tiles",
-    "rating": 2500
+    "rating": 2600
    },
    {
     "index": "E",
     "name": "DivMEX",
-    "rating": 2400
+    "rating": 2500
    },
    {
     "index": "F",
@@ -2002,12 +2002,12 @@
    {
     "index": "F1",
     "name": "Beaver's Jumping Track (Easy Version)",
-    "rating": 2500
+    "rating": 2600
    },
    {
     "index": "F2",
     "name": "Beaver's Jumping Track (Hard Version)",
-    "rating": 2700
+    "rating": 2800
    }
   ]
  },
@@ -2034,7 +2034,7 @@
    {
     "index": "D",
     "name": "How Long Until Nothing Remains?",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "E1",
@@ -2049,7 +2049,7 @@
    {
     "index": "F",
     "name": "Who Will Witness the End?",
-    "rating": 3100
+    "rating": 3300
    }
   ]
  },
@@ -2113,7 +2113,7 @@
    {
     "index": "D",
     "name": "Hypercarp and Interdimensional Jumps",
-    "rating": 1800
+    "rating": 1900
    },
    {
     "index": "E",
@@ -2123,7 +2123,7 @@
    {
     "index": "F",
     "name": "4-beauty",
-    "rating": 2600
+    "rating": 2700
    }
   ]
  },
@@ -2155,12 +2155,12 @@
    {
     "index": "E",
     "name": "Generational Triplets",
-    "rating": 2100
+    "rating": 2200
    },
    {
     "index": "F",
     "name": "Spectral Components",
-    "rating": 2600
+    "rating": 2700
    }
   ]
  },
@@ -2207,7 +2207,7 @@
    {
     "index": "G",
     "name": "Nightcrawler",
-    "rating": 2200
+    "rating": 2300
    }
   ]
  },
@@ -2234,7 +2234,7 @@
    {
     "index": "D",
     "name": "Good Pair Queries",
-    "rating": 1400
+    "rating": 1500
    },
    {
     "index": "E",
@@ -2271,22 +2271,22 @@
    {
     "index": "C",
     "name": "Double-Rift Dial",
-    "rating": 2000
+    "rating": 2100
    },
    {
     "index": "D",
     "name": "Xor Permutation Matrix",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "E1",
     "name": "String (Easy Version)",
-    "rating": 2800
+    "rating": 3100
    },
    {
     "index": "E2",
     "name": "String (Hard Version)",
-    "rating": 3000
+    "rating": 3100
    },
    {
     "index": "F",
@@ -2402,7 +2402,7 @@
    {
     "index": "D2",
     "name": "Construct an Array (Hard Version)",
-    "rating": 2000
+    "rating": 2100
    },
    {
     "index": "E",
@@ -2412,7 +2412,7 @@
    {
     "index": "F",
     "name": "Familiar?",
-    "rating": 2800
+    "rating": 2900
    },
    {
     "index": "G",
@@ -2496,12 +2496,12 @@
    {
     "index": "E",
     "name": "lce4113 and Security Game",
-    "rating": 2600
+    "rating": 2700
    },
    {
     "index": "F",
     "name": "Whoname and Unsorted Array",
-    "rating": 2900
+    "rating": 3100
    }
   ]
  },
@@ -2528,7 +2528,7 @@
    {
     "index": "D",
     "name": "Two Digit Strings",
-    "rating": 1600
+    "rating": 1700
    },
    {
     "index": "E",
@@ -2629,7 +2629,7 @@
    {
     "index": "A",
     "name": "Nim Game Is XOR Game",
-    "rating": 1300
+    "rating": 1400
    },
    {
     "index": "B",
@@ -2644,7 +2644,7 @@
    {
     "index": "D",
     "name": "Hunting the Beast",
-    "rating": 2500
+    "rating": 2600
    },
    {
     "index": "E",
@@ -2723,17 +2723,17 @@
    {
     "index": "E",
     "name": "Permutation Commutation",
-    "rating": 2100
+    "rating": 2200
    },
    {
     "index": "F",
     "name": "Paint the Array",
-    "rating": 2400
+    "rating": 2500
    },
    {
     "index": "G",
     "name": "Send GCDs",
-    "rating": 2900
+    "rating": 3000
    },
    {
     "index": "H",
@@ -2869,7 +2869,7 @@
    {
     "index": "E",
     "name": "Vlad, Misha and Two Arrays",
-    "rating": 2100
+    "rating": 2200
    },
    {
     "index": "F",
@@ -2879,7 +2879,7 @@
    {
     "index": "G",
     "name": "Stripe, Token and Two Players",
-    "rating": 2700
+    "rating": 2900
    }
   ]
  },
@@ -2901,7 +2901,7 @@
    {
     "index": "C1",
     "name": "Seating Arrangement (Easy Version)",
-    "rating": 1300
+    "rating": 1400
    },
    {
     "index": "C2",
@@ -2911,7 +2911,7 @@
    {
     "index": "D",
     "name": "Magical Tiered Cake",
-    "rating": 2000
+    "rating": 2100
    },
    {
     "index": "E",
@@ -3010,7 +3010,7 @@
    {
     "index": "E",
     "name": "Graph Cutting",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "F",
@@ -3052,7 +3052,7 @@
    {
     "index": "F",
     "name": "Game on Growing Tree",
-    "rating": 2700
+    "rating": 2900
    }
   ]
  },
@@ -3074,12 +3074,12 @@
    {
     "index": "C1",
     "name": "Cirno and Number (Easy Version)",
-    "rating": 1500
+    "rating": 1600
    },
    {
     "index": "C2",
     "name": "Cirno and Number (Hard Version)",
-    "rating": 1600
+    "rating": 1700
    },
    {
     "index": "D",
@@ -3094,7 +3094,7 @@
    {
     "index": "E2",
     "name": "Amanojaku and Sequence (Hard Version)",
-    "rating": 2500
+    "rating": 2600
    },
    {
     "index": "F",
@@ -3116,17 +3116,17 @@
    {
     "index": "B",
     "name": "Zhily and Barknights",
-    "rating": 1600
+    "rating": 1700
    },
    {
     "index": "C",
     "name": "Zhily and Signpost",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "D",
     "name": "Zhily and Cycle",
-    "rating": 2800
+    "rating": 2900
    },
    {
     "index": "E",
@@ -3252,7 +3252,7 @@
    {
     "index": "E",
     "name": "Mental Monumental (Hard Version)",
-    "rating": 2300
+    "rating": 2400
    },
    {
     "index": "F",
@@ -3284,7 +3284,7 @@
    {
     "index": "C",
     "name": "Median Partition",
-    "rating": 1500
+    "rating": 1600
    },
    {
     "index": "D",
@@ -3351,7 +3351,7 @@
    {
     "index": "G",
     "name": "Simple Problem",
-    "rating": 2900
+    "rating": 3000
    }
   ]
  },
@@ -3383,7 +3383,7 @@
    {
     "index": "D",
     "name": "MEX Replacement on Tree",
-    "rating": 2700
+    "rating": 2800
    },
    {
     "index": "E",
@@ -3457,7 +3457,7 @@
    {
     "index": "D",
     "name": "EXPloration, EXPloitation, and Gain Some EXPerience!",
-    "rating": 2800
+    "rating": 2900
    },
    {
     "index": "E",
@@ -3531,12 +3531,12 @@
    {
     "index": "C",
     "name": "Grid Covering",
-    "rating": 1300
+    "rating": 1400
    },
    {
     "index": "D",
     "name": "Flip the Bit (Hard Version)",
-    "rating": 1900
+    "rating": 2000
    },
    {
     "index": "E",
@@ -3551,7 +3551,7 @@
    {
     "index": "G",
     "name": "Down the Pivot",
-    "rating": 2600
+    "rating": 2700
    },
    {
     "index": "H",
@@ -3687,7 +3687,7 @@
    {
     "index": "F",
     "name": "A Simple Problem",
-    "rating": 2800
+    "rating": 3000
    }
   ]
  },
@@ -3813,12 +3813,12 @@
    {
     "index": "F",
     "name": "Sum of Fractions",
-    "rating": 2200
+    "rating": 2300
    },
    {
     "index": "G",
     "name": "Grid Path",
-    "rating": 2700
+    "rating": 2800
    }
   ]
  },
@@ -3855,7 +3855,7 @@
    {
     "index": "E",
     "name": "Counting Cute Arrays",
-    "rating": 2700
+    "rating": 2800
    }
   ]
  },
@@ -3939,12 +3939,12 @@
    {
     "index": "C",
     "name": "Upside Down Dijkstra",
-    "rating": 2200
+    "rating": 2300
    },
    {
     "index": "D",
     "name": "Christmas Tree Un-decoration",
-    "rating": 2600
+    "rating": 2900
    },
    {
     "index": "E",
@@ -3959,17 +3959,17 @@
    {
     "index": "G",
     "name": "Extra Transition",
-    "rating": 3100
+    "rating": 3500
    },
    {
     "index": "H",
     "name": "Reflect Sort",
-    "rating": 1800
+    "rating": 1900
    },
    {
     "index": "I",
     "name": "Growth Factor",
-    "rating": 2900
+    "rating": 3000
    },
    {
     "index": "J",
@@ -3979,7 +3979,7 @@
    {
     "index": "K",
     "name": "Time Display Stickers",
-    "rating": 1300
+    "rating": 1400
    },
    {
     "index": "L",
@@ -4159,7 +4159,7 @@
    {
     "index": "E",
     "name": "Simons and Dividing the Rhythm",
-    "rating": 2100
+    "rating": 2200
    },
    {
     "index": "F",
@@ -4169,7 +4169,7 @@
    {
     "index": "G",
     "name": "Simons and Diophantus Equation",
-    "rating": 3000
+    "rating": 3100
    }
   ]
  },
@@ -4206,7 +4206,7 @@
    {
     "index": "F",
     "name": "Binary Search with One Swap",
-    "rating": 2600
+    "rating": 2800
    }
   ]
  },
@@ -4253,7 +4253,7 @@
    {
     "index": "F2",
     "name": "Monotone Monochrome Matrices (Hard Version)",
-    "rating": 2800
+    "rating": 3000
    },
    {
     "index": "G",
@@ -4305,7 +4305,7 @@
    {
     "index": "G1",
     "name": "Monotone Monochrome Matrices (Easy Version)",
-    "rating": 2500
+    "rating": 2600
    },
    {
     "index": "G2",
@@ -4347,7 +4347,7 @@
    {
     "index": "F",
     "name": "Fish Fight",
-    "rating": 2900
+    "rating": 3000
    }
   ]
  },
@@ -4384,7 +4384,7 @@
    {
     "index": "F",
     "name": "Parabola Independence",
-    "rating": 2000
+    "rating": 2100
    },
    {
     "index": "G",
@@ -4453,7 +4453,7 @@
    {
     "index": "A",
     "name": "Friendly Numbers",
-    "rating": 800
+    "rating": 900
    },
    {
     "index": "B",
@@ -4525,7 +4525,7 @@
    {
     "index": "F2",
     "name": "Again Trees... (hard version)",
-    "rating": 3000
+    "rating": 3100
    }
   ]
  },
@@ -4552,7 +4552,7 @@
    {
     "index": "D",
     "name": "Cool Problem",
-    "rating": 2600
+    "rating": 2700
    },
    {
     "index": "E",
@@ -4693,12 +4693,12 @@
    {
     "index": "D1",
     "name": "Little String (Easy Version)",
-    "rating": 1900
+    "rating": 2000
    },
    {
     "index": "D2",
     "name": "Little String (Hard Version)",
-    "rating": 2200
+    "rating": 2300
    },
    {
     "index": "E",
@@ -4787,7 +4787,7 @@
    {
     "index": "D",
     "name": "Prufer Vertex",
-    "rating": 2500
+    "rating": 2600
    },
    {
     "index": "E",
@@ -4802,7 +4802,7 @@
    {
     "index": "G",
     "name": "Maximize Determinant",
-    "rating": 3300
+    "rating": 3500
    }
   ]
  },
@@ -4939,12 +4939,12 @@
    {
     "index": "E",
     "name": "LCM is Legendary Counting Master",
-    "rating": 2100
+    "rating": 2200
    },
    {
     "index": "F",
     "name": "Jumping Man",
-    "rating": 2500
+    "rating": 2600
    },
    {
     "index": "G",
